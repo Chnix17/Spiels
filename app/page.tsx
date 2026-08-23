@@ -181,13 +181,13 @@ export default function Home() {
     const categories = [...new Set(filteredQuickSpiels.map(s => s.category))];
     
     return (
-      <div className="space-y-6">
+      <div className="space-y-4 sm:space-y-6">
         {categories.map(category => (
           <Card
             key={category}
-            title={<span className="font-semibold">{category}</span>}
-            className="shadow-sm hover:shadow-md transition-shadow"
-            extra={<Badge count={filteredQuickSpiels.filter(s => s.category === category).length} />}
+            title={<span className="font-semibold text-gray-900 dark:text-white">{category}</span>}
+            className="shadow-sm hover:shadow-md transition-shadow border-gray-200 dark:border-gray-700"
+            extra={<Badge count={filteredQuickSpiels.filter(s => s.category === category).length} style={{ backgroundColor: 'var(--primary)' }} />}
           >
             <Space orientation="vertical" className="w-full" size="middle">
               {filteredQuickSpiels
@@ -199,7 +199,7 @@ export default function Home() {
                     <Card
                       key={index}
                       size="small"
-                      className="bg-gray-50 dark:bg-gray-800"
+                      className="bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700 hover:border-orange-300 dark:hover:border-orange-700 transition-colors"
                       extra={
                         <Space>
                           <Tooltip title={isFavorite ? 'Remove from favorites' : 'Add to favorites'}>
@@ -207,6 +207,7 @@ export default function Home() {
                               type="text"
                               icon={isFavorite ? <StarFilled className="text-yellow-500" /> : <StarOutlined />}
                               onClick={() => toggleFavorite(spielId)}
+                              className="hover:bg-gray-200 dark:hover:bg-gray-700"
                             />
                           </Tooltip>
                           <Tooltip title="Copy to clipboard">
@@ -214,12 +215,13 @@ export default function Home() {
                               type="text"
                               icon={<CopyOutlined />}
                               onClick={() => copyToClipboard(spiel.text)}
+                              className="hover:bg-gray-200 dark:hover:bg-gray-700"
                             />
                           </Tooltip>
                         </Space>
                       }
                     >
-                      <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0">
+                      <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 text-gray-700 dark:text-gray-300">
                         {spiel.text}
                       </Paragraph>
                     </Card>
@@ -259,19 +261,19 @@ export default function Home() {
     };
 
     return (
-      <div className="space-y-6">
+      <div className="space-y-4 sm:space-y-6">
         {Object.entries(groupedByEDD).map(([eddStatus, scenarios]) => 
           scenarios.length > 0 && (
             <Card
               key={eddStatus}
               title={
                 <Space>
-                  <ClockCircleOutlined />
-                  <span>{getEDDStatusLabel(eddStatus)}</span>
-                  <Badge count={scenarios.length} />
+                  <ClockCircleOutlined className="text-orange-500" />
+                  <span className="text-gray-900 dark:text-white">{getEDDStatusLabel(eddStatus)}</span>
+                  <Badge count={scenarios.length} style={{ backgroundColor: 'var(--primary)' }} />
                 </Space>
               }
-              className="shadow-sm hover:shadow-md transition-shadow"
+              className="shadow-sm hover:shadow-md transition-shadow border-gray-200 dark:border-gray-700"
             >
               <Space orientation="vertical" className="w-full" size="middle">
                 {scenarios.map((scenario, index) => {
@@ -283,7 +285,7 @@ export default function Home() {
                       key={index}
                       size="small"
                       title={scenario.scenario || `Scenario ${index + 1}`}
-                      className="bg-orange-50 dark:bg-orange-900"
+                      className="bg-orange-50 dark:bg-orange-900/30 border-orange-200 dark:border-orange-800 hover:border-orange-300 dark:hover:border-orange-700 transition-colors"
                       extra={
                         <Space>
                           <Tag color={getEDDStatusColor(scenario.eddStatus)}>
@@ -294,6 +296,7 @@ export default function Home() {
                               type="text"
                               icon={isFavorite ? <StarFilled className="text-yellow-500" /> : <StarOutlined />}
                               onClick={() => toggleFavorite(spielId)}
+                              className="hover:bg-orange-100 dark:hover:bg-orange-800"
                             />
                           </Tooltip>
                         </Space>
@@ -302,26 +305,26 @@ export default function Home() {
                       <Space orientation="vertical" className="w-full" size="small">
                         {scenario.problem && (
                           <div>
-                            <Text strong className="text-orange-600">Problem: </Text>
-                            <Text>{scenario.problem}</Text>
+                            <Text strong className="text-orange-600 dark:text-orange-400">Problem: </Text>
+                            <Text className="text-gray-700 dark:text-gray-300">{scenario.problem}</Text>
                           </div>
                         )}
                         {scenario.rootCause && (
                           <div>
-                            <Text strong className="text-red-600">Root Cause: </Text>
-                            <Text>{scenario.rootCause}</Text>
+                            <Text strong className="text-red-600 dark:text-red-400">Root Cause: </Text>
+                            <Text className="text-gray-700 dark:text-gray-300">{scenario.rootCause}</Text>
                           </div>
                         )}
                         {scenario.orderSituation && (
                           <div>
-                            <Text strong className="text-purple-600">Order Situation: </Text>
-                            <Text>{scenario.orderSituation}</Text>
+                            <Text strong className="text-purple-600 dark:text-purple-400">Order Situation: </Text>
+                            <Text className="text-gray-700 dark:text-gray-300">{scenario.orderSituation}</Text>
                           </div>
                         )}
                         {scenario.suggestionSpiel && (
-                          <Card size="small" className="bg-orange-100 dark:bg-orange-800 mt-2" title="💡 Suggestion Spiel">
+                          <Card size="small" className="bg-orange-100 dark:bg-orange-800/50 mt-2 border-orange-200 dark:border-orange-700" title="💡 Suggestion Spiel">
                             <Space className="w-full justify-between">
-                              <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1">
+                              <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                                 {scenario.suggestionSpiel}
                               </Paragraph>
                               <Tooltip title="Copy suggestion">
@@ -329,15 +332,16 @@ export default function Home() {
                                   type="text"
                                   icon={<CopyOutlined />}
                                   onClick={() => copyToClipboard(scenario.suggestionSpiel || '')}
+                                  className="hover:bg-orange-200 dark:hover:bg-orange-700"
                                 />
                               </Tooltip>
                             </Space>
                           </Card>
                         )}
                         {scenario.acknowledgement && (
-                          <Card size="small" className="bg-orange-50 dark:bg-orange-900 mt-2" title="Response Script">
+                          <Card size="small" className="bg-orange-50 dark:bg-orange-900/30 mt-2 border-orange-200 dark:border-orange-800" title="Response Script">
                             <Space className="w-full justify-between">
-                              <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
+                              <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                                 {scenario.acknowledgement}
                               </Paragraph>
                               <Tooltip title="Copy script">
@@ -345,6 +349,7 @@ export default function Home() {
                                   type="text"
                                   icon={<CopyOutlined />}
                                   onClick={() => copyToClipboard(scenario.acknowledgement || '')}
+                                  className="hover:bg-orange-200 dark:hover:bg-orange-700"
                                 />
                               </Tooltip>
                             </Space>
@@ -369,12 +374,12 @@ export default function Home() {
 
   const renderExpediteProcess = () => {
     return (
-      <div className="space-y-4">
+      <div className="space-y-3 sm:space-y-4">
         {spielData.expediteProcesses.map((process, index) => (
           <Card
             key={index}
             title={process.scenario || process.reasonCode || `Process ${index + 1}`}
-            className="shadow-sm hover:shadow-md transition-shadow"
+            className="shadow-sm hover:shadow-md transition-shadow border-gray-200 dark:border-gray-700"
             extra={
               process.kbArticle && (
                 <Tag color="orange">KB: {process.kbArticle}</Tag>
@@ -384,26 +389,26 @@ export default function Home() {
             <Space orientation="vertical" className="w-full" size="small">
               {process.background && (
                 <div>
-                  <Text strong className="text-orange-600">Background: </Text>
-                  <Paragraph className="mb-0">{process.background}</Paragraph>
+                  <Text strong className="text-orange-600 dark:text-orange-400">Background: </Text>
+                  <Paragraph className="mb-0 text-gray-700 dark:text-gray-300">{process.background}</Paragraph>
                 </div>
               )}
               {process.solution && (
                 <div>
-                  <Text strong className="text-green-600">Solution: </Text>
-                  <Paragraph className="mb-0">{process.solution}</Paragraph>
+                  <Text strong className="text-green-600 dark:text-green-400">Solution: </Text>
+                  <Paragraph className="mb-0 text-gray-700 dark:text-gray-300">{process.solution}</Paragraph>
                 </div>
               )}
               {process.link && (
                 <div>
-                  <Text strong className="text-blue-600">Link: </Text>
-                  <Text>{process.link}</Text>
+                  <Text strong className="text-blue-600 dark:text-blue-400">Link: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{process.link}</Text>
                 </div>
               )}
               {process.procedure && (
-                <Card size="small" className="bg-orange-50 dark:bg-orange-900 mt-2" title="📋 Procedure">
+                <Card size="small" className="bg-orange-50 dark:bg-orange-900/30 mt-2 border-orange-200 dark:border-orange-800" title="📋 Procedure">
                   <Space className="w-full justify-between">
-                    <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
+                    <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                       {process.procedure}
                     </Paragraph>
                     <Tooltip title="Copy procedure">
@@ -411,14 +416,15 @@ export default function Home() {
                         type="text"
                         icon={<CopyOutlined />}
                         onClick={() => copyToClipboard(process.procedure || '')}
+                        className="hover:bg-orange-200 dark:hover:bg-orange-700"
                       />
                     </Tooltip>
                   </Space>
                 </Card>
               )}
               {process.additionalInfo && (
-                <Card size="small" className="bg-blue-50 dark:bg-blue-900 mt-2" title="ℹ️ Additional Information">
-                  <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0">
+                <Card size="small" className="bg-blue-50 dark:bg-blue-900/30 mt-2 border-blue-200 dark:border-blue-800" title="ℹ️ Additional Information">
+                  <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 text-gray-700 dark:text-gray-300">
                     {process.additionalInfo}
                   </Paragraph>
                 </Card>
@@ -505,9 +511,18 @@ export default function Home() {
     
     // Find matching or default spiel based on location
     const getExpediteSpiel = () => {
-      const matchedLocation = spielData.expediteRootCause.find(
+      // Try to find exact location match first
+      let matchedLocation = spielData.expediteRootCause.find(
         item => item.location?.toLowerCase() === parcelLocation.toLowerCase()
       );
+      
+      // If no exact match, try partial match (e.g., "J & T Express" should match "J & T Express - Beyond EDD")
+      if (!matchedLocation) {
+        matchedLocation = spielData.expediteRootCause.find(
+          item => parcelLocation.toLowerCase().includes(item.location?.toLowerCase() || '') ||
+                  item.location?.toLowerCase().includes(parcelLocation.toLowerCase())
+        );
+      }
       
       let baseSpiel = '';
       
@@ -658,148 +673,159 @@ export default function Home() {
     const eddStatusColor = eddStatus === 'before-edd' ? 'green' : eddStatus === 'day-of-edd' ? 'orange' : 'red';
 
     return (
-      <div className="space-y-4">
-        <Card size="small" className="bg-gray-50 dark:bg-gray-800">
-          <Space orientation="vertical" className="w-full" size="middle">
-            <div>
-              <Text strong>Parcel Location:</Text>
-              <Input
-                placeholder="e.g., Iloilo DC, Manila Hub"
-                value={parcelLocation}
-                onChange={(e) => setParcelLocation(e.target.value)}
-                style={{ width: '100%', marginTop: 8 }}
-              />
-            </div>
-            <div>
-              <Text strong>Current Date:</Text>
-              <Input
-                placeholder="MM-DD-YYYY"
-                value={currentDate}
-                disabled
-                style={{ width: '100%', marginTop: 8 }}
-              />
-            </div>
-            <div>
-              <Text strong>Estimated Delivery Date (EDD):</Text>
-              <Input
-                placeholder="MM-DD-YYYY"
-                value={estimatedDeliveryDate}
-                onChange={(e) => setEstimatedDeliveryDate(e.target.value)}
-                style={{ width: '100%', marginTop: 8 }}
-              />
-            </div>
-            <div>
-              <Text strong>Latest Update Date/Time:</Text>
-              <Input
-                placeholder="Enter or paste date/time (e.g., 08-23-2026 14:30)"
-                value={latestUpdateDateTime}
-                onChange={(e) => setLatestUpdateDateTime(e.target.value)}
-                style={{ width: '100%', marginTop: 8 }}
-              />
-            </div>
-            <div>
-              <Space>
-                <Text strong>In last mile hub?</Text>
-                <Checkbox
-                  checked={isInLastMileHub}
-                  onChange={(e) => setIsInLastMileHub(e.target.checked)}
-                />
+      <div className="space-y-3 sm:space-y-4">
+        <div className="flex flex-col lg:flex-row gap-4">
+          {/* Left Panel - Main Inputs and Generated Spiel */}
+          <div className="flex-1 space-y-3 sm:space-y-4">
+            <Card size="small" className="bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700">
+              <Space orientation="vertical" className="w-full" size="middle">
+                <div>
+                  <Text strong>Parcel Location:</Text>
+                  <Input
+                    placeholder="e.g., Iloilo DC, Manila Hub"
+                    value={parcelLocation}
+                    onChange={(e) => setParcelLocation(e.target.value)}
+                    style={{ width: '100%', marginTop: 8 }}
+                  />
+                </div>
+                <div>
+                  <Text strong>Current Date:</Text>
+                  <Input
+                    placeholder="MM-DD-YYYY"
+                    value={currentDate}
+                    disabled
+                    style={{ width: '100%', marginTop: 8 }}
+                  />
+                </div>
+                <div>
+                  <Text strong>Estimated Delivery Date (EDD):</Text>
+                  <Input
+                    placeholder="MM-DD-YYYY"
+                    value={estimatedDeliveryDate}
+                    onChange={(e) => setEstimatedDeliveryDate(e.target.value)}
+                    style={{ width: '100%', marginTop: 8 }}
+                  />
+                </div>
+                <div>
+                  <Text strong>Latest Update Date/Time:</Text>
+                  <Input
+                    placeholder="Enter or paste date/time (e.g., 08-23-2026 14:30)"
+                    value={latestUpdateDateTime}
+                    onChange={(e) => setLatestUpdateDateTime(e.target.value)}
+                    style={{ width: '100%', marginTop: 8 }}
+                  />
+                </div>
+                <div>
+                  <Space>
+                    <Text strong>In last mile hub?</Text>
+                    <Checkbox
+                      checked={isInLastMileHub}
+                      onChange={(e) => setIsInLastMileHub(e.target.checked)}
+                    />
+                  </Space>
+                </div>
+                
+                {estimatedDeliveryDate && currentDate && (
+                  <div>
+                    <Text strong>EDD Status: </Text>
+                    <Tag color={eddStatusColor}>{eddStatusLabel}</Tag>
+                  </div>
+                )}
+                {/* {estimatedDeliveryDate && currentDate && (
+                  <div>
+                    <Text strong>Return & Refund Eligibility: </Text>
+                    <Tag color={returnRefundEligibility.eligible ? 'green' : 'red'}>
+                      {returnRefundEligibility.eligible ? 'Eligible' : 'Not Eligible'}
+                    </Tag>
+                  </div>
+                )} */}
               </Space>
-            </div>
-            
-            {estimatedDeliveryDate && currentDate && (
-              <div>
-                <Text strong>EDD Status: </Text>
-                <Tag color={eddStatusColor}>{eddStatusLabel}</Tag>
-              </div>
+            </Card>
+
+            {currentSpiel && (
+              <Card 
+                title="💬 Generated Expedite Spiel" 
+                className="shadow-sm hover:shadow-md transition-shadow"
+                extra={
+                  <Tag color={eddStatusColor}>{eddStatusLabel}</Tag>
+                }
+              >
+                <Space className="w-full justify-between">
+                  <Paragraph ellipsis={{ rows: 4, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
+                    {currentSpiel}
+                  </Paragraph>
+                  <Tooltip title="Copy spiel">
+                    <Button
+                      type="text"
+                      icon={<CopyOutlined />}
+                      onClick={() => copyToClipboard(currentSpiel)}
+                    />
+                  </Tooltip>
+                </Space>
+              </Card>
             )}
-            {/* {estimatedDeliveryDate && currentDate && (
-              <div>
-                <Text strong>Return & Refund Eligibility: </Text>
-                <Tag color={returnRefundEligibility.eligible ? 'green' : 'red'}>
-                  {returnRefundEligibility.eligible ? 'Eligible' : 'Not Eligible'}
-                </Tag>
-              </div>
-            )} */}
-          </Space>
-        </Card>
+          </div>
 
-        {currentSpiel && (
-          <Card 
-            title="💬 Generated Expedite Spiel" 
-            className="shadow-sm hover:shadow-md transition-shadow"
-            extra={
-              <Tag color={eddStatusColor}>{eddStatusLabel}</Tag>
-            }
-          >
-            <Space className="w-full justify-between">
-              <Paragraph ellipsis={{ rows: 4, expandable: true }} className="mb-0 flex-1">
-                {currentSpiel}
-              </Paragraph>
-              <Tooltip title="Copy spiel">
-                <Button
-                  type="text"
-                  icon={<CopyOutlined />}
-                  onClick={() => copyToClipboard(currentSpiel)}
-                />
-              </Tooltip>
-            </Space>
-          </Card>
-        )}
+          {/* Right Panel - Ticket Generation */}
+          <div className="lg:w-96 space-y-3 sm:space-y-4">
+            <Card 
+              title="🎫 Generate Ticket" 
+              className="shadow-sm hover:shadow-md transition-shadow bg-blue-50 dark:bg-blue-900/30 border-blue-200 dark:border-blue-800"
+            >
+              <Space orientation="vertical" className="w-full" size="middle">
+                <div>
+                  <Text strong>Order SN:</Text>
+                  <Input
+                    placeholder="Enter Order SN"
+                    value={orderSN}
+                    onChange={(e) => setOrderSN(e.target.value)}
+                    style={{ width: '100%', marginTop: 8 }}
+                  />
+                </div>
+                <div>
+                  <Text strong>Expedite Delivery Reason:</Text>
+                  <Select
+                    placeholder="Select a reason"
+                    value={selectedExpediteReason}
+                    onChange={(value) => setSelectedExpediteReason(value)}
+                    style={{ width: '100%', marginTop: 8 }}
+                    options={[
+                      { label: 'Before EDD with no movement for 3-7 days', value: 'Before EDD with no movement for 3-7 days' },
+                      { label: 'Before EDD with no movement for 8 days or more', value: 'Before EDD with no movement for 8 days or more' },
+                      { label: 'Before EDD ≥24 hours in LM hub', value: 'Before EDD ≥24 hours in LM hub' },
+                      { label: '1 day before EDD but not yet in LM hub', value: '1 day before EDD but not yet in LM hub' },
+                      { label: 'Day of EDD but not yet out for delivery', value: 'Day of EDD but not yet out for delivery' },
+                      { label: 'After EDD not yet at LM hub but buyer is willing to wait', value: 'After EDD not yet at LM hub but buyer is willing to wait' },
+                      { label: 'After EDD with no movement for 5 days or more', value: 'After EDD with no movement for 5 days or more' },
+                      { label: 'Out for delivery beyond 8PM', value: 'Out for delivery beyond 8PM' },
+                      { label: 'Misrouted order status updates', value: 'Misrouted order status updates' }
+                    ]}
+                  />
+                </div>
 
-        <div>
-          <br></br>
-              <Text strong>Order SN:</Text>
-              <Input
-                placeholder="Enter Order SN"
-                value={orderSN}
-                onChange={(e) => setOrderSN(e.target.value)}
-                style={{ width: '100%', marginTop: 8 }}
-              />
-            </div>
-            <div>
-              <Text strong>Expedite Delivery Reason:</Text>
-              <Select
-                placeholder="Select a reason"
-                value={selectedExpediteReason}
-                onChange={(value) => setSelectedExpediteReason(value)}
-                style={{ width: '100%', marginTop: 8 }}
-                options={[
-                  { label: 'Before EDD with no movement for 3-7 days', value: 'Before EDD with no movement for 3-7 days' },
-                  { label: 'Before EDD with no movement for 8 days or more', value: 'Before EDD with no movement for 8 days or more' },
-                  { label: 'Before EDD ≥24 hours in LM hub', value: 'Before EDD ≥24 hours in LM hub' },
-                  { label: '1 day before EDD but not yet in LM hub', value: '1 day before EDD but not yet in LM hub' },
-                  { label: 'Day of EDD but not yet out for delivery', value: 'Day of EDD but not yet out for delivery' },
-                  { label: 'After EDD not yet at LM hub but buyer is willing to wait', value: 'After EDD not yet at LM hub but buyer is willing to wait' },
-                  { label: 'After EDD with no movement for 5 days or more', value: 'After EDD with no movement for 5 days or more' },
-                  { label: 'Out for delivery beyond 8PM', value: 'Out for delivery beyond 8PM' },
-                  { label: 'Misrouted order status updates', value: 'Misrouted order status updates' }
-                ]}
-              />
-            </div>
-
-        {orderSN && selectedExpediteReason && (
-          <Card 
-            title="🎫 Generated Ticket" 
-            className="shadow-sm hover:shadow-md transition-shadow bg-blue-50 dark:bg-blue-900"
-          >
-            <Space orientation="vertical" className="w-full" size="small">
-              <pre className="mb-0 whitespace-pre-wrap font-sans text-sm">
-                {generateTicketText()}
-              </pre>
-              <Tooltip title="Copy ticket">
-                <Button
-                  type="primary"
-                  icon={<CopyOutlined />}
-                  onClick={() => copyToClipboard(generateTicketText())}
-                  className="w-full"
-                >
-                  Copy Ticket
-                </Button>
-              </Tooltip>
-            </Space>
-          </Card>
-        )}
+                {orderSN && selectedExpediteReason && (
+                  <div className="mt-4">
+                    <Divider className="my-2" />
+                    <Text strong className="block mb-2">Generated Ticket:</Text>
+                    <pre className="mb-2 whitespace-pre-wrap font-sans text-sm bg-white dark:bg-gray-800 p-2 rounded border border-gray-200 dark:border-gray-700">
+                      {generateTicketText()}
+                    </pre>
+                    <Tooltip title="Copy ticket">
+                      <Button
+                        type="primary"
+                        icon={<CopyOutlined />}
+                        onClick={() => copyToClipboard(generateTicketText())}
+                        className="w-full"
+                      >
+                        Copy Ticket
+                      </Button>
+                    </Tooltip>
+                  </div>
+                )}
+              </Space>
+            </Card>
+          </div>
+        </div>
 
         {estimatedDeliveryDate && currentDate && returnRefundEligibility.eligible && (
           <Card 
@@ -811,12 +837,12 @@ export default function Home() {
           >
             <Space orientation="vertical" className="w-full" size="small">
               <Text strong>Eligibility Reason: {returnRefundEligibility.reason}</Text>
-              <Paragraph className="mb-0">
+              <Paragraph className="mb-0 text-gray-700 dark:text-gray-300">
                 {returnRefundEligibility.guide}
               </Paragraph>
               {returnRefundEligibility.spiel && (
                 <Space className="w-full justify-between">
-                  <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1">
+                  <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                     {returnRefundEligibility.spiel}
                   </Paragraph>
                   <Tooltip title="Copy spiel">
@@ -842,12 +868,12 @@ export default function Home() {
           >
             <Space orientation="vertical" className="w-full" size="small">
               <Text strong>Eligibility Reason: {returnRefundEligibility.reason}</Text>
-              <Paragraph className="mb-0">
+              <Paragraph className="mb-0 text-gray-700 dark:text-gray-300">
                 {returnRefundEligibility.guide}
               </Paragraph>
               {returnRefundEligibility.spiel && (
                 <Space className="w-full justify-between">
-                  <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1">
+                  <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                     {returnRefundEligibility.spiel}
                   </Paragraph>
                   <Tooltip title="Copy spiel">
@@ -878,26 +904,26 @@ export default function Home() {
     }
 
     return (
-      <div className="space-y-6">
+      <div className="space-y-4 sm:space-y-6">
         <Card title="EDR Cases - Expedite Delivery Request" className="shadow-sm">
           <Space orientation="vertical" className="w-full" size="large">
             {spielData.edrCases.map((edrCase, index) => (
               <Card
                 key={index}
                 size="small"
-                className="bg-orange-50 dark:bg-orange-900"
+                className="bg-orange-50 dark:bg-orange-900/30 border-orange-200 dark:border-orange-800"
                 title={`EDR Case ${index + 1}`}
               >
                 <Space orientation="vertical" className="w-full" size="small">
                   {edrCase.beforeEDD && (
                     <div>
-                      <Text strong className="text-green-600">Before EDD: </Text>
+                      <Text strong className="text-green-600 dark:text-green-400">Before EDD: </Text>
                       <Tag color="green">{edrCase.beforeEDD}</Tag>
                     </div>
                   )}
                   {edrCase.dayOfEDD && (
                     <div>
-                      <Text strong className="text-orange-600">Day of EDD: </Text>
+                      <Text strong className="text-orange-600 dark:text-orange-400">Day of EDD: </Text>
                       <Tag color="orange">{edrCase.dayOfEDD}</Tag>
                     </div>
                   )}
@@ -946,7 +972,7 @@ export default function Home() {
               label: 'Main Spiel',
               children: (
                 <div>
-                  <div className="space-y-4">
+                  <div className="space-y-3 sm:space-y-4">
                     {(() => {
                       const startIndex = (mainSpielCurrentPage - 1) * mainSpielItemsPerPage;
                       const endIndex = startIndex + mainSpielItemsPerPage;
@@ -961,14 +987,14 @@ export default function Home() {
                           <Space orientation="vertical" className="w-full" size="small">
                             {item.rootCause && (
                               <div>
-                                <Text strong className="text-red-600">Root Cause: </Text>
-                                <Text>{item.rootCause}</Text>
+                                <Text strong className="text-red-600 dark:text-red-400">Root Cause: </Text>
+                                <Text className="text-gray-700 dark:text-gray-300">{item.rootCause}</Text>
                               </div>
                             )}
                             {item.spiel && (
-                              <Card size="small" className="bg-blue-50 dark:bg-blue-900" title="💬 Spiel">
+                              <Card size="small" className="bg-blue-50 dark:bg-blue-900/30 border-blue-200 dark:border-blue-800" title="💬 Spiel">
                                 <Space className="w-full justify-between">
-                                  <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
+                                  <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                                     {item.spiel}
                                   </Paragraph>
                                   <Tooltip title="Copy spiel">
@@ -1009,7 +1035,7 @@ export default function Home() {
                   <Card className="shadow-sm">
                     <Space orientation="vertical" className="w-full" size="large">
                       <div>
-                        <Text strong className="text-green-600 text-lg">Select Payment Method: </Text>
+                        <Text strong className="text-green-600 dark:text-green-400 text-lg">Select Payment Method: </Text>
                         <Select
                           placeholder="Select payment method"
                           style={{ width: '100%', marginTop: 8 }}
@@ -1043,9 +1069,9 @@ export default function Home() {
                         refundSpiel = refundSpiels[selectedPaymentMethod] || '';
                         
                         return refundSpiel ? (
-                          <Card className="bg-orange-50 dark:bg-orange-900" title="⏱️ Generated Refund Spiel">
+                          <Card className="bg-orange-50 dark:bg-orange-900/30 border-orange-200 dark:border-orange-800" title="⏱️ Generated Refund Spiel">
                             <Space className="w-full justify-between">
-                              <Paragraph ellipsis={{ rows: 5, expandable: true }} className="mb-0 flex-1 text-base">
+                              <Paragraph ellipsis={{ rows: 5, expandable: true }} className="mb-0 flex-1 text-base text-gray-700 dark:text-gray-300">
                                 {refundSpiel}
                               </Paragraph>
                               <Tooltip title="Copy refund spiel">
@@ -1074,7 +1100,7 @@ export default function Home() {
                   <Card className="shadow-sm">
                     <Space orientation="vertical" className="w-full" size="large">
                       <div>
-                        <Text strong className="text-blue-600 text-lg">Select Return Status: </Text>
+                        <Text strong className="text-blue-600 dark:text-blue-400 text-lg">Select Return Status: </Text>
                         <Select
                           placeholder="Select return status"
                           style={{ width: '100%', marginTop: 8 }}
@@ -1092,7 +1118,7 @@ export default function Home() {
                       </div>
                       
                       <div>
-                        <Text strong className="text-purple-600 text-lg">Latest Update Date/Time: </Text>
+                        <Text strong className="text-purple-600 dark:text-purple-400 text-lg">Latest Update Date/Time: </Text>
                         <Input
                           placeholder="Enter or paste date/time (e.g., 08-23-2026 or 08-23-2026 14:30)"
                           style={{ width: '100%', marginTop: 8 }}
@@ -1148,9 +1174,9 @@ export default function Home() {
                         
                         return (
                           <Space orientation="vertical" className="w-full" size="middle">
-                            <Card className="bg-green-50 dark:bg-green-900" title="📋 Generated Status Spiel">
+                            <Card className="bg-green-50 dark:bg-green-900/30 border-green-200 dark:border-green-800" title="📋 Generated Status Spiel">
                               <Space className="w-full justify-between">
-                                <Paragraph ellipsis={{ rows: 5, expandable: true }} className="mb-0 flex-1 text-base">
+                                <Paragraph ellipsis={{ rows: 5, expandable: true }} className="mb-0 flex-1 text-base text-gray-700 dark:text-gray-300">
                                   {statusSpiel}
                                 </Paragraph>
                                 <Tooltip title="Copy status spiel">
@@ -1166,12 +1192,12 @@ export default function Home() {
                             </Card>
                             
                             {statusSpiels.length > 0 && (
-                              <Card className="bg-blue-50 dark:bg-blue-900" title="💡 Recommended Spiels">
+                              <Card className="bg-blue-50 dark:bg-blue-900/30 border-blue-200 dark:border-blue-800" title="💡 Recommended Spiels">
                                 <Space orientation="vertical" className="w-full" size="small">
                                   {statusSpiels.map((spiel, index) => (
-                                    <Card key={index} size="small" className="bg-white dark:bg-gray-800">
+                                    <Card key={index} size="small" className="bg-white dark:bg-gray-800 border-gray-200 dark:border-gray-700">
                                       <Space className="w-full justify-between">
-                                        <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1 text-base">
+                                        <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1 text-base text-gray-700 dark:text-gray-300">
                                           {spiel}
                                         </Paragraph>
                                         <Tooltip title="Copy spiel">
@@ -1211,7 +1237,7 @@ export default function Home() {
     }
 
     return (
-      <div className="space-y-4">
+      <div className="space-y-3 sm:space-y-4">
         {spielData.rootCauseSpiels.map((item, index) => (
           <Card
             key={index}
@@ -1220,9 +1246,9 @@ export default function Home() {
           >
             <Space orientation="vertical" className="w-full" size="small">
               {item.apologySpiel && (
-                <Card size="small" className="bg-red-50 dark:bg-red-900" title="🙏 Apology Spiel">
+                <Card size="small" className="bg-red-50 dark:bg-red-900/30 border-red-200 dark:border-red-800" title="🙏 Apology Spiel">
                   <Space className="w-full justify-between">
-                    <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1">
+                    <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                       {item.apologySpiel}
                     </Paragraph>
                     <Tooltip title="Copy apology">
@@ -1236,9 +1262,9 @@ export default function Home() {
                 </Card>
               )}
               {item.empathySpiel && (
-                <Card size="small" className="bg-purple-50 dark:bg-purple-900" title="💜 Empathy Spiel">
+                <Card size="small" className="bg-purple-50 dark:bg-purple-900/30 border-purple-200 dark:border-purple-800" title="💜 Empathy Spiel">
                   <Space className="w-full justify-between">
-                    <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1">
+                    <Paragraph ellipsis={{ rows: 2, expandable: true }} className="mb-0 flex-1 text-gray-700 dark:text-gray-300">
                       {item.empathySpiel}
                     </Paragraph>
                     <Tooltip title="Copy empathy">
@@ -1253,14 +1279,14 @@ export default function Home() {
               )}
               {item.courierInfo && (
                 <div>
-                  <Text strong className="text-blue-600">Courier Info: </Text>
-                  <Text>{item.courierInfo}</Text>
+                  <Text strong className="text-blue-600 dark:text-blue-400">Courier Info: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.courierInfo}</Text>
                 </div>
               )}
               {item.deliverySchedule && (
                 <div>
-                  <Text strong className="text-green-600">Delivery Schedule: </Text>
-                  <Text>{item.deliverySchedule}</Text>
+                  <Text strong className="text-green-600 dark:text-green-400">Delivery Schedule: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.deliverySchedule}</Text>
                 </div>
               )}
               {item.helpCenterLink && (
@@ -1268,8 +1294,8 @@ export default function Home() {
               )}
               {item.helpCenterArticle && (
                 <div>
-                  <Text strong className="text-orange-600">Help Center: </Text>
-                  <Text>{item.helpCenterArticle}</Text>
+                  <Text strong className="text-orange-600 dark:text-orange-400">Help Center: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.helpCenterArticle}</Text>
                 </div>
               )}
             </Space>
@@ -1298,7 +1324,7 @@ export default function Home() {
           >
             <Space orientation="vertical" className="w-full" size="small">
               {item.spiel && (
-                <Card size="small" className="bg-orange-50 dark:bg-orange-900" title="💬 Spiel">
+                <Card size="small" className="bg-orange-50 dark:bg-orange-900/30 border-orange-200 dark:border-orange-800" title="💬 Spiel">
                   <Space className="w-full justify-between">
                     <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
                       {item.spiel}
@@ -1315,26 +1341,26 @@ export default function Home() {
               )}
               {item.scenario && (
                 <div>
-                  <Text strong className="text-red-600">Scenario: </Text>
-                  <Text>{item.scenario}</Text>
+                  <Text strong className="text-red-600 dark:text-red-400">Scenario: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.scenario}</Text>
                 </div>
               )}
               {item.caseToProcess && (
                 <div>
-                  <Text strong className="text-blue-600">Case to Process: </Text>
-                  <Text>{item.caseToProcess}</Text>
+                  <Text strong className="text-blue-600 dark:text-blue-400">Case to Process: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.caseToProcess}</Text>
                 </div>
               )}
               {item.issue && (
                 <div>
-                  <Text strong className="text-orange-600">Issue: </Text>
-                  <Text>{item.issue}</Text>
+                  <Text strong className="text-orange-600 dark:text-orange-400">Issue: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.issue}</Text>
                 </div>
               )}
               {item.additionalInfo && (
                 <div>
-                  <Text strong className="text-gray-600">Additional Info: </Text>
-                  <Text>{item.additionalInfo}</Text>
+                  <Text strong className="text-gray-600 dark:text-gray-400">Additional Info: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.additionalInfo}</Text>
                 </div>
               )}
             </Space>
@@ -1363,7 +1389,7 @@ export default function Home() {
           >
             <Space orientation="vertical" className="w-full" size="small">
               {item.description && (
-                <Card size="small" className="bg-gray-50 dark:bg-gray-800" title="📝 Description">
+                <Card size="small" className="bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700" title="📝 Description">
                   <Space className="w-full justify-between">
                     <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
                       {item.description}
@@ -1380,14 +1406,14 @@ export default function Home() {
               )}
               {item.helpCenterLink && (
                 <div>
-                  <Text strong className="text-blue-600">Help Center Link: </Text>
-                  <Text>{item.helpCenterLink}</Text>
+                  <Text strong className="text-blue-600 dark:text-blue-400">Help Center Link: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.helpCenterLink}</Text>
                 </div>
               )}
               {item.additionalInfo && (
                 <div>
                   <Text strong className="text-orange-600">Additional Info: </Text>
-                  <Text>{item.additionalInfo}</Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.additionalInfo}</Text>
                 </div>
               )}
             </Space>
@@ -1417,12 +1443,12 @@ export default function Home() {
             <Space orientation="vertical" className="w-full" size="small">
               {item.condition && (
                 <div>
-                  <Text strong className="text-red-600">Condition: </Text>
-                  <Text>{item.condition}</Text>
+                  <Text strong className="text-red-600 dark:text-red-400">Condition: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.condition}</Text>
                 </div>
               )}
               {item.spiel && (
-                <Card size="small" className="bg-blue-50 dark:bg-blue-900" title="💬 Spiel">
+                <Card size="small" className="bg-blue-50 dark:bg-blue-900/30 border-blue-200 dark:border-blue-800" title="💬 Spiel">
                   <Space className="w-full justify-between">
                     <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
                       {item.spiel}
@@ -1439,8 +1465,8 @@ export default function Home() {
               )}
               {item.procedure && (
                 <div>
-                  <Text strong className="text-green-600">Procedure: </Text>
-                  <Text>{item.procedure}</Text>
+                  <Text strong className="text-green-600 dark:text-green-400">Procedure: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.procedure}</Text>
                 </div>
               )}
               {item.eligibility && (
@@ -1448,8 +1474,8 @@ export default function Home() {
               )}
               {item.refundInfo && (
                 <div>
-                  <Text strong className="text-orange-600">Refund Info: </Text>
-                  <Text>{item.refundInfo}</Text>
+                  <Text strong className="text-orange-600 dark:text-orange-400">Refund Info: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.refundInfo}</Text>
                 </div>
               )}
             </Space>
@@ -1478,7 +1504,7 @@ export default function Home() {
           >
             <Space orientation="vertical" className="w-full" size="small">
               {item.spiel && (
-                <Card size="small" className="bg-blue-50 dark:bg-blue-900" title="💬 Spiel">
+                <Card size="small" className="bg-blue-50 dark:bg-blue-900/30 border-blue-200 dark:border-blue-800" title="💬 Spiel">
                   <Space className="w-full justify-between">
                     <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
                       {item.spiel}
@@ -1498,8 +1524,8 @@ export default function Home() {
               )}
               {item.helpCenterArticle && (
                 <div>
-                  <Text strong className="text-orange-600">Help Center: </Text>
-                  <Text>{item.helpCenterArticle}</Text>
+                  <Text strong className="text-orange-600 dark:text-orange-400">Help Center: </Text>
+                  <Text className="text-gray-700 dark:text-gray-300">{item.helpCenterArticle}</Text>
                 </div>
               )}
             </Space>
@@ -1557,8 +1583,8 @@ export default function Home() {
     const eddStatusColor = eddStatus === 'before-edd' ? 'green' : eddStatus === 'day-of-edd' ? 'orange' : 'red';
 
     return (
-      <div className="space-y-4">
-        <Card size="small" className="bg-gray-50 dark:bg-gray-800">
+      <div className="space-y-3 sm:space-y-4">
+        <Card size="small" className="bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700">
           <Space>
             <Text strong>Filter by Courier:</Text>
             <Select
@@ -1595,12 +1621,12 @@ export default function Home() {
             <Card
               key={index}
               title={item.courier || `Delivery ${index + 1}`}
-              className="shadow-sm hover:shadow-md transition-shadow"
+              className="shadow-sm hover:shadow-md transition-shadow border-gray-200 dark:border-gray-700"
               extra={estimatedDeliveryDate && <Tag color={eddStatusColor}>{eddStatusLabel}</Tag>}
             >
               <Space orientation="vertical" className="w-full" size="small">
                 {modifiedSpiel && (
-                  <Card size="small" className="bg-orange-50 dark:bg-orange-900" title="💬 Spiel">
+                  <Card size="small" className="bg-orange-50 dark:bg-orange-900/30 border-orange-200 dark:border-orange-800" title="💬 Spiel">
                     <Space className="w-full justify-between">
                       <Paragraph ellipsis={{ rows: 3, expandable: true }} className="mb-0 flex-1">
                         {modifiedSpiel}
@@ -1617,14 +1643,14 @@ export default function Home() {
                 )}
                 {item.deliverySchedule && (
                   <div>
-                    <Text strong className="text-green-600">Delivery Schedule: </Text>
-                    <Text>{item.deliverySchedule}</Text>
+                    <Text strong className="text-green-600 dark:text-green-400">Delivery Schedule: </Text>
+                    <Text className="text-gray-700 dark:text-gray-300">{item.deliverySchedule}</Text>
                   </div>
                 )}
                 {item.additionalInfo && (
                   <div>
-                    <Text strong className="text-gray-600">Additional Info: </Text>
-                    <Text>{item.additionalInfo}</Text>
+                    <Text strong className="text-gray-600 dark:text-gray-400">Additional Info: </Text>
+                    <Text className="text-gray-700 dark:text-gray-300">{item.additionalInfo}</Text>
                   </div>
                 )}
               </Space>
@@ -1655,7 +1681,7 @@ export default function Home() {
                   <Card
                     key={index}
                     size="small"
-                    className="bg-gray-50 dark:bg-gray-800"
+                    className="bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700"
                     extra={
                       <Space>
                         <Button
@@ -1751,18 +1777,21 @@ export default function Home() {
       }}
     >
       <Layout className="min-h-screen">
-        <Header className="bg-orange-500 shadow-sm px-4 lg:px-8">
+        <Header className="bg-white dark:bg-gray-900 shadow-sm px-4 sm:px-6 lg:px-8 border-b border-gray-200 dark:border-gray-800">
           <div className="flex items-center justify-between max-w-7xl mx-auto">
             <div className="flex items-center gap-3">
               <Button
                 type="text"
                 icon={<MenuOutlined />}
                 onClick={() => setDrawerOpen(true)}
-                className="lg:hidden text-white"
+                className="lg:hidden text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
               />
-             
+              {/* <div className="flex items-center gap-2">
+                <BookOutlined className="text-xl text-orange-500" />
+                <span className="text-lg font-semibold text-gray-900 dark:text-white hidden sm:block">Spiels Guide</span>
+              </div> */}
             </div>
-            <div className="hidden md:block flex-1 max-w-md mx-8">
+            <div className="hidden md:block flex-1 max-w-md mx-4 sm:mx-8">
               <Input
                 placeholder="Search spiels..."
                 prefix={<SearchOutlined />}
@@ -1770,44 +1799,40 @@ export default function Home() {
                 onChange={(e) => setSearchTerm(e.target.value)}
                 allowClear
                 size="large"
+                className="bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700"
               />
             </div>
-            {/* <Badge count={favorites.size} showZero>
-              <Button
-                type={selectedCategory === 'favorites' ? 'primary' : 'default'}
-                icon={<StarOutlined />}
-                onClick={() => setSelectedCategory('favorites' as SpielCategory)}
-                className={selectedCategory === 'favorites' ? 'bg-orange-600 border-orange-600' : ''}
-              >
-                <span className="hidden sm:inline">Favorites</span>
-              </Button>
-            </Badge> */}
           </div>
         </Header>
 
-        <Layout className="max-w-7xl mx-auto w-full">
+        <Layout className="max-w-7xl mx-auto w-full flex-1">
           <Sider
-            width={250}
-            className="hidden lg:block"
+            width={240}
+            className="hidden lg:block bg-white dark:bg-gray-900 border-r border-gray-200 dark:border-gray-800"
             theme={isDarkMode ? 'dark' : 'light'}
           >
-            <Menu
-              mode="inline"
-              selectedKeys={[selectedCategory]}
-              items={menuItems}
-              onClick={({ key }) => setSelectedCategory(key as SpielCategory)}
-              className="border-r-0"
-            />
+            <div className="p-4">
+              <Menu
+                mode="inline"
+                selectedKeys={[selectedCategory]}
+                items={menuItems}
+                onClick={({ key }) => setSelectedCategory(key as SpielCategory)}
+                className="border-r-0"
+                style={{ background: 'transparent' }}
+              />
+            </div>
           </Sider>
 
-          <Content className="p-4 lg:p-8 bg-gray-50 dark:bg-gray-950 min-h-screen">
-            <div className="md:hidden mb-4">
+          <Content className="p-4 sm:p-6 lg:p-8 bg-white dark:bg-gray-900 min-h-screen">
+            <div className="md:hidden mb-6">
               <Input
                 placeholder="Search spiels..."
                 prefix={<SearchOutlined />}
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 allowClear
+                size="large"
+                className="bg-gray-50 dark:bg-gray-800 border-gray-200 dark:border-gray-700"
               />
             </div>
 
@@ -1816,22 +1841,26 @@ export default function Home() {
         </Layout>
 
         <Drawer
-          title="Navigation"
-        placement="left"
-        onClose={() => setDrawerOpen(false)}
-        open={drawerOpen}
-        className="lg:hidden"
-      >
-        <Menu
-          mode="inline"
-          selectedKeys={[selectedCategory]}
-          items={menuItems}
-          onClick={({ key }) => {
-            setSelectedCategory(key as SpielCategory);
-            setDrawerOpen(false);
+          title={<span className="text-lg font-semibold">Navigation</span>}
+          placement="left"
+          onClose={() => setDrawerOpen(false)}
+          open={drawerOpen}
+          className="lg:hidden"
+          styles={{
+            body: { padding: 0 }
           }}
-        />
-      </Drawer>
+        >
+          <Menu
+            mode="inline"
+            selectedKeys={[selectedCategory]}
+            items={menuItems}
+            onClick={({ key }) => {
+              setSelectedCategory(key as SpielCategory);
+              setDrawerOpen(false);
+            }}
+            className="border-r-0"
+          />
+        </Drawer>
       </Layout>
     </ConfigProvider>
   );

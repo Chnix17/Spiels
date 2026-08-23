@@ -348,30 +348,48 @@ export function processOrderCancel(data: any[]): OrderCancel[] {
 }
 
 export function processExpediteRootCause(): ExpediteRootCause[] {
-  // Sample data for expedite root cause scenarios
-  return [
-    {
-      location: 'Iloilo DC',
-      currentStatus: 'In transit to last-mile hub',
-      beforeEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Iloilo DC and within {EDD DATE}.',
-      dayOfEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Iloilo DC and day of {EDD DATE}.',
-      afterEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Iloilo DC and beyond {EDD DATE}.'
-    },
-    {
-      location: 'Manila Hub',
-      currentStatus: 'Arrived at sorting facility',
-      beforeEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Manila Hub and within {EDD DATE}.',
-      dayOfEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Manila Hub and day of {EDD DATE}.',
-      afterEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Manila Hub and beyond {EDD DATE}.'
-    },
-    {
-      location: 'Cebu Gateway',
-      currentStatus: 'Processing at gateway',
-      beforeEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Cebu Gateway and within {EDD DATE}.',
-      dayOfEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Cebu Gateway and day of {EDD DATE}.',
-      afterEDDSpiel: 'As per checking your order po, as of {LATEST UPDATE} your parcel is currently in Cebu Gateway and beyond {EDD DATE}.'
+  // Process logistics data to create expedite root cause entries
+  const locationMap = new Map<string, ExpediteRootCause>();
+  
+  LogisticsRootCauseData.forEach((item: any) => {
+    const locationName = item['__EMPTY'];
+    if (!locationName || typeof locationName !== 'string') return;
+    
+    // Skip non-courier entries (these are other spiels like "THANK", "APOLOGIZE", etc.)
+    if (!locationName.includes('Express') && !locationName.includes('WSI') && !locationName.includes('2GO') && !locationName.includes('XDE') && !locationName.includes('YTO')) {
+      return;
     }
-  ];
+    
+    // Get the base location name (remove any EDD suffix)
+    let baseLocation = locationName.replace(/\s*-\s*(Beyond|Day of)\s*EDD$/i, '').trim();
+    
+    // Get the spiel text (use the date field as it contains the actual spiel)
+    const spielText = item['08-23-2026'] || item['__EMPTY_1'] || item['__EMPTY_2'] || '';
+    
+    if (!locationMap.has(baseLocation)) {
+      locationMap.set(baseLocation, {
+        location: baseLocation,
+        currentStatus: 'Out for delivery',
+        beforeEDDSpiel: '',
+        dayOfEDDSpiel: '',
+        afterEDDSpiel: ''
+      });
+    }
+    
+    const locationEntry = locationMap.get(baseLocation)!;
+    
+    // Determine which EDD status this entry represents based on the original location name
+    if (locationName.toLowerCase().includes('beyond edd')) {
+      locationEntry.afterEDDSpiel = spielText;
+    } else if (locationName.toLowerCase().includes('day of edd')) {
+      locationEntry.dayOfEDDSpiel = spielText;
+    } else {
+      // Default entry (no EDD suffix) - treat as "within" EDD
+      locationEntry.beforeEDDSpiel = spielText;
+    }
+  });
+  
+  return Array.from(locationMap.values());
 }
 
 export function getSpielData(): SpielData {

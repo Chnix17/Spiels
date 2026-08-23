@@ -208,13 +208,43 @@
     "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Sunday"
   },
   {
+    "__EMPTY": "J & T Express - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via J & T Express. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "J & T Express - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via J & T Express. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Sunday"
+  },
+  {
     "__EMPTY": "Flash Express",
-    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via Flash Express. Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 08-23-2026. It is now out for delivery po via Flash Express. Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "Flash Express - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 08-23-2026. It is now out for delivery po via Flash Express. Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "Flash Express - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 08-23-2026. It is now out for delivery po via Flash Express. Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
     "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
   },
   {
     "__EMPTY": "SPX Express",
-    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via SPX Express. Ang delivery schedule po nila ay 8:00 AM - 7:00 PM from Monday to Saturday.",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 12-21-2003. It is now out for delivery po via SPX Express. Ang delivery schedule po nila ay 8:00 AM - 7:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 7:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "SPX Express - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 12-21-2003. It is now out for delivery po via SPX Express. Ang delivery schedule po nila ay 8:00 AM - 7:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 7:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "SPX Express - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 12-21-2003. It is now out for delivery po via SPX Express. Ang delivery schedule po nila ay 8:00 AM - 7:00 PM from Monday to Saturday.",
     "__EMPTY_4": "8:00 AM - 7:00 PM from Monday to Saturday"
   },
   {
@@ -223,8 +253,28 @@
     "__EMPTY_4": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)"
   },
   {
+    "__EMPTY": "YTO Express - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via YTO Express. Ang delivery schedule po nila ay 9:00 AM - 6:00 PM from Monday to Saturday (including holidays).",
+    "__EMPTY_4": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)"
+  },
+  {
+    "__EMPTY": "YTO Express - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via YTO Express. Ang delivery schedule po nila ay 9:00 AM - 6:00 PM from Monday to Saturday (including holidays).",
+    "__EMPTY_4": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)"
+  },
+  {
     "__EMPTY": "WSI (Metro Manila)",
     "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Metro Manila). Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "WSI (Metro Manila) - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Metro Manila). Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "WSI (Metro Manila) - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Metro Manila). Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
     "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
   },
   {
@@ -233,17 +283,68 @@
     "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
   },
   {
+    "__EMPTY": "XDE Logistics - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via XDE Logistics. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "XDE Logistics - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via XDE Logistics. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
     "__EMPTY": "2GO",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via 2GO. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "2GO - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via 2GO. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "2GO - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via 2GO. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "2GO - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via 2GO. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "2GO - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via 2GO. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
     "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
   },
   {
     "__EMPTY": "WSI (Visayas)",
-    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via 2GO. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Visayas). Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "7:00 AM - 9:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "WSI (Visayas) - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Visayas). Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "7:00 AM - 9:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "WSI (Visayas) - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Visayas). Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
     "__EMPTY_4": "7:00 AM - 9:00 PM from Monday to Saturday"
   },
   {
     "__EMPTY": "WSI (Mindanao)",
     "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Mindanao). Ang delivery schedule po nila ay 8:00 AM - 5:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 5:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "WSI (Mindanao) - Beyond EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is beyond the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Mindanao). Ang delivery schedule po nila ay 8:00 AM - 5:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 5:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "WSI (Mindanao) - Day of EDD",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is on the day of the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Mindanao). Ang delivery schedule po nila ay 8:00 AM - 5:00 PM from Monday to Saturday.",
     "__EMPTY_4": "8:00 AM - 5:00 PM from Monday to Saturday"
   },
   {
