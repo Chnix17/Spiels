@@ -1,0 +1,49 @@
+[
+  {
+    "ACCEPTED": "PROBLEM",
+    "__EMPTY": "Nasaan na yung refund ko?\n\nNakareceive na ako ng notification na approved na raw refund request pero wala ako nareceive na refund?\n\nAyokong magactivate ng ShopeePay, irefund niyo ako sa bank account ko."
+  },
+  {
+    "ACCEPTED": "ROOT CAUSE",
+    "__EMPTY": "Buyer was not able to activate their ShopeePay account within 3 days from the refund created date.\n\nBuyer wants to be refunded via a Bank account.\n\nBuyer exceeded ShopeePay limit.\nBuyer wants to be refunded via remittance or GCash.\nBuyer hasn't received their refund on their credit/debit card."
+  },
+  {
+    "ACCEPTED": "PROCEDURE",
+    "__EMPTY": "Check the Related Return/Refund status in General Info\n\nReturn Status: Accepted"
+  },
+  {
+    "__EMPTY_1": "REASON CODE",
+    "__EMPTY_2": "PROCEDURE",
+    "__EMPTY_3": "SPIEL"
+  },
+  {
+    "ACCEPTED": "IDENTIFY THE CAUSE",
+    "__EMPTY": " Refund not received in ShopeePay more than 48 hours (ShopeePay is already activated)",
+    "__EMPTY_1": "Return/Refund | Refund/Escrow_R/R | Refund not received in Shopee Wallet (Wallet exceed limit)",
+    "__EMPTY_2": "Obtain the following information and escalate the case to PH - L2 CS ShopeePay\n\nUsername: \nOrder ID: \nReturn ID: \nBuyer or seller:\nRefund amount: \nDetailed concern: "
+  },
+  {
+    "__EMPTY": "Refund not received in ShopeePay (ShopeePay is not activated)",
+    "__EMPTY_1": "Return/Refund | Refund/Escrow_R/R | Refund not received in ShopeePay/ APW (Wallet not activated)",
+    "__EMPTY_2": "Educate the buyer on how to activate their ShopeePay account",
+    "__EMPTY_3": "Dahil po hindi pa activated ang ShopeePay ay kailangan mo pa itong i activate. I can guide you po. ",
+    "__EMPTY_4": "Para ma-activate ang ShopeePay, i-tap lang ang “ShopeePay” sa Homepage Wallet Bar ng Shopee App.",
+    "__EMPTY_5": "You can proceed po by filling out the information needed. Kapag na-activate na ang ShopeePay account mo, pakisend po ng screenshot ng ShopeePay account bilang confirmation.",
+    "__EMPTY_6": "Para magamit ang ShopeePay sa pag-transfer o pag-withdraw ng funds, kailangan po muna itong i-verify. You can also refer to this help center guide po: https://help.shopee.ph/portal/4/article/81143"
+  },
+  {
+    "__EMPTY": "Refund not received in ShopeePay (ShopeePay exceed limit - Inflow Limit)"
+  },
+  {
+    "__EMPTY": "Refund not received in Bank account"
+  },
+  {
+    "__EMPTY": "Refund not received in credit/debit card"
+  },
+  {
+    "__EMPTY": "Buyer wants the refund to be credited to their bank account instead of ShopeePay"
+  },
+  {
+    "__EMPTY": "Buyer does not want to be refunded via ShopeePay or Bank account"
+  }
+]

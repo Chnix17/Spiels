@@ -1,0 +1,74 @@
+[
+  {
+    "__EMPTY": "SPX",
+    "__EMPTY_8": "Use this tool to check if the order is eligible for RR In-Transit"
+  },
+  {
+    "__EMPTY": "Out for delivery/ Last mile hub with failed delivery attempts",
+    "CB Orders (not yet in PH)": "SPX",
+    "__EMPTY_4": "Non-SPX"
+  },
+  {
+    "__EMPTY": "COD",
+    "__EMPTY_1": "NON-COD",
+    "__EMPTY_8": "https://lookerstudio.google.com/reporting/15e23ff2-8fa6-4512-9360-8f909acd0ff2/page/xQmAE"
+  },
+  {
+    "__EMPTY": "Naiintindihan po namin na gusto niyo pong i-cancel ang inyong order XXXXXX. Upon checking, hindi po namin mapoprocess ang cancellation sa end namin, pero may option naman po kayo na i-refuse ang order kapag dineliver ito.",
+    "__EMPTY_1": "Naiintindihan po namin na gusto niyo pong i-cancel ang inyong order XXXXXX. Upon checking, hindi po namin mapoprocess ang cancellation sa end namin, pero may option naman po kayo na i-refuse ang order kapag dineliver ito.",
+    "__EMPTY_2": "Since you used Credit/Debit as your payment method po, the refund will be credited within 5 to 45 days business days depending on the billing cycle of your card. ",
+    "CB Orders (not yet in PH)": "Para matulungan po namin kayo sa pag-file ng return/refund request, heto po ang mga steps na pwede ninyong sundan:",
+    "__EMPTY_7": "Eligible",
+    "__EMPTY_8": "Para matulungan po namin kayo sa pag-file ng return/refund request, heto po ang mga steps na pwede ninyong sundan:"
+  },
+  {
+    "__EMPTY": "Please be reminded po na kapag nag cancel po tayo ng 2 or more Cash on Delivery(COD) orders, may posibilidad na madeactivate ang payment option na ito for 90 days.",
+    "__EMPTY_1": "Kapag naibalik na po sa seller ang item, ipo-process po namin ang refund niyo. Pakitake-note na lang po ng refund processing timelines na ito base sa payment method na ginamit niyo.",
+    "__EMPTY_2": "Since you used SpayLater as your payment method po, the refund amount will be added sa inyong available credit limit, with the adjustment reflecting on future billing.",
+    "CB Orders (not yet in PH)": "Me Tab >> To Receive under My Purchases >> Select an Order then tap Request Refund >> Select Reason to Refund \"Others\" >> Confirm",
+    "__EMPTY_8": "Me Tab >> To Receive under My Purchases >> Select an Order then tap Request Refund >> Select Reason to Refund \"Others\" >> Confirm"
+  },
+  {
+    "__EMPTY": "Pero kapag hindi naman po tayo ang at fault ito naman po ay appealable. . For further details, kindly refer to this guide: https://help.shopee.ph/portal/article/135000",
+    "__EMPTY_1": "Since you used SeaBank as your payment method po, marerefund po kayo sa loob ng 24 to 48 hours po sa inyong SeaBank account.",
+    "__EMPTY_2": "Since you used XXXX as your payment method po, marerefund po kayo sa loob ng 24 to 48 hours po sa inyong ShopeePay.",
+    "CB Orders (not yet in PH)": "Sa Request Refund Page, siguraduhin lang po na naka-select ang Refund Only bilang solution.\nPag okay na po, i-click ninyo ang Submit.",
+    "__EMPTY_7": "Not Eligible",
+    "__EMPTY_8": "Pasensya na po, pero sa ngayon hindi pa eligible ang order ninyo for cancellation."
+  },
+  {
+    "__EMPTY": "Last mile hub (no delivery attempts)"
+  },
+  {
+    "__EMPTY": "Naiintindihan po namin na gusto ninyong ipa-cancel ang order XXXXXXX. Don’t worry po, iko-coordinate ko ito sa aming team para ma-proceed ang request ninyo.",
+    "CB Orders (not yet in PH)": "Sa Request Refund Page, siguraduhin lang po na naka-select ang Refund Only bilang solution.",
+    "__EMPTY_8": "No worries po. I suggest po na hintayin muna na makarating ang order sa local partner logistics para ma-enable ulit ang Request to Cancel option."
+  },
+  {
+    "__EMPTY": "Paalala lang po na subject pa rin ito for approval and we cannot guarantee the order cancellation. We highly recommend monitoring the order status for further updates ",
+    "CB Orders (not yet in PH)": "Pag okay na po, i-click ninyo ang Submit.",
+    "__EMPTY_8": "Kung darating na po ang parcel, pwede ninyo rin i-refuse upon delivery."
+  },
+  {
+    "__EMPTY": "As part of the process po, confirm ko lang if this is still your active email address po? XXXXXXXEMAILXX.",
+    "__EMPTY_8": "At kung matanggap po ninyo ang order, may option kayo na mag-file ng return/refund request pagkatapos ma-deliver."
+  },
+  {
+    "__EMPTY": "Thank you for confirming your email address po."
+  },
+  {
+    "__EMPTY": "Allow me to process the request to return the parcel to the seller po for 1-2 minutes. Okay lang po ba?"
+  },
+  {
+    "__EMPTY": "CANCEL VIA APP"
+  },
+  {
+    "__EMPTY": "Maari ko po kayong gabayan sa pag-cancel ng inyong order. Narito po ang mga hakbang na maaari ninyong sundan"
+  },
+  {
+    "__EMPTY": "Me Tab >> To Ship >> Select Order >> Cancel Order >> Confirm"
+  },
+  {
+    "__EMPTY": "Kapag na-confirm na po ninyo ang cancellation, automatic na makakansela ang order sa system po."
+  }
+]

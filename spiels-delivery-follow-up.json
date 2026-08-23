@@ -1,0 +1,47 @@
+[
+  {
+    "SCENARIO": "Crossborder Order Follow-Up Handling",
+    "REASON CODE": "Logistics / Delivery / Expedite delivery",
+    "PROBLEM": "Buyers contact Shopee Customer Service to check their parcel’s delivery status—whether it's on time or delayed. They usually do this when they're in a hurry, want to ensure timely arrival, or just need reassurance.",
+    "ROOT CAUSE": "The parcel is in transit to the next location.",
+    "KB/ARTICLE": 95529,
+    "SOLUTION": "BEFORE EDD Only proceed to this section if the order is not yet handed over to the local 3PL.",
+    "ORDER SITUATION": "Overseas Seller to CB Warehouse",
+    "PROCEDURE": " Acknowledge the user’s concern and inform them to expect the order to be delivered to them within the expected delivery date. The Courier Delivery Lead Time for overseas orders may take up to 9-18 days.",
+    "ACKNOWLEDGEMENT": "Salamat po sa inyong paghihintay. Upon checking our system, as of XXXXXXXX, your order is still in transit to the Crossborder Warehouse. No worries po—inaasahan pa rin naming maideliver ito within the expected delivery date, which is XXXXXXXXX.",
+    "REASON CODE_1": "Logistics / Delivery / Expedite delivery"
+  },
+  {
+    "ROOT CAUSE": "The parcel has not been scanned and has undergone sortation.",
+    "ORDER SITUATION": "Already in PH but is undergoing customs clearing",
+    "PROCEDURE": "Acknowledge the user’s concern and inform them to expect the order to be delivered to them within the expected delivery date.",
+    "ACKNOWLEDGEMENT": "Salamat po sa inyong paghihintay. Upon checking our system, as of XXXXXXXX, your order is already in Philippines but is undergoing customs clearing. No worries po—inaasahan pa rin naming maideliver ito within the expected delivery date, which is XXXXXXXXX.",
+    "REASON CODE_1": "Order SN\nShipping ID\n3PL \nBuyer/Seller field\nEmail address\nBusiness User Identity"
+  },
+  {
+    "ROOT CAUSE": "Crossborder parcels go through customs clearance.",
+    "SOLUTION": "DAY OF EDD Only proceed to this section if the order is not yet handed over to the local 3PL.",
+    "PROCEDURE": "Ask the buyer if they are still willing to wait.",
+    "ACKNOWLEDGEMENT": "We appreciate your patience. Rest assured that your order is still on its way to you. Kindly continue monitoring the order status updates on your Shopee app.\nIf you change your mind and you decide to cancel your order, you have the option to request a return/refund.\nFor more information about how to request a return/refund, please refer to this Help Center article: https://help.shopee.ph/portal/4/article/81231 "
+  },
+  {
+    "ROOT CAUSE": "The parcel was tagged lost or damaged.",
+    "PROCEDURE": "No longer willing to wait",
+    "ACKNOWLEDGEMENT": "Non-COD: Ask the buyer to request a refund once the R/R button is available. "
+  },
+  {
+    "ACKNOWLEDGEMENT": "COD: Follow the In-transit Order Cancellation Requests article."
+  },
+  {
+    "ROOT CAUSE": "Operational and fulfillment issues",
+    "SOLUTION": "AFTER EDD Only proceed to this section if the order is not yet handed over to the local 3PL.",
+    "PROCEDURE": "Advise the buyer to repurchase and assist them in filing a return/refund request",
+    "ACKNOWLEDGEMENT": "I understand you feel XXXXEMOTION that the parcel was not delivered by the expected delivery date which was XXXEDD. At the moment, your parcel is still in the XXLOCATION"
+  },
+  {
+    "ACKNOWLEDGEMENT": "Because we value your time and effort, I highly recommend to re-purchase your desired item from a local shop for faster delivery lead time. As for your ongoing order, please request for a refund once the button is available to you and select “I didn’t receive my items” as the Refund/Return reason."
+  },
+  {
+    "SCENARIO": "Customer wants to know where is their order"
+  }
+]

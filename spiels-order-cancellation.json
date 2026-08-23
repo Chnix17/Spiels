@@ -1,0 +1,74 @@
+[
+  {
+    "For paid orders visit kb article": "Check on Order Cancellation Refund Status",
+    "Check status Section 4": "Solution - L1 Agents"
+  },
+  {
+    "EMAIL": "GREETINGS",
+    "Check status Section 4": "Request to Cancel an Order - Order Confirmed"
+  },
+  {
+    "EMAIL": "SC",
+    "__EMPTY": "/ack",
+    "__EMPTY_1": "/orderid",
+    "__EMPTY_2": "/tyorderid",
+    "__EMPTY_3": "/hold",
+    "__EMPTY_4": "/tyhold",
+    "__EMPTY_5": "/tyholdex",
+    "__EMPTY_6": "/askcancel",
+    "For paid orders visit kb article": "/cancelapp",
+    "Check status Section 4": "/fbscod",
+    "__EMPTY_7": "/fbsnoncod",
+    "__EMPTY_9": "/dayofacl2"
+  },
+  {
+    "EMAIL": "SCENARIO",
+    "rnjmst@gmail.com": "CONCERN",
+    "__EMPTY": "ACKNOWLEDGE",
+    "__EMPTY_1": "ASK ORDER ID",
+    "__EMPTY_2": "THANKS ORDER ID",
+    "__EMPTY_3": "HOLD",
+    "__EMPTY_4": "THANKS HOLD",
+    "__EMPTY_5": "THANKS HOLD EXTEND",
+    "__EMPTY_6": "ASK CANCEL",
+    "For paid orders visit kb article": "CANCEL VIA APP",
+    "Check status Section 4": "BEFORE ACL 2 (FULFILLED BY SHOPEE)",
+    "__EMPTY_8": "BEFORE ACL 2 (NON - FULFILLED BY SHOPEE)",
+    "__EMPTY_9": "DAY OF ACL 2",
+    "CHECK LOGISTIC STATUS": "AFTER ACL 2"
+  },
+  {
+    "Check status Section 4": "COD",
+    "__EMPTY_7": "NON COD",
+    "__EMPTY_8": "CANCEL VIA APP"
+  },
+  {
+    "EMAIL": "ORDER CANCELLATION",
+    "rnjmst@gmail.com": "Gusto kong i cancel order ko",
+    "__EMPTY": "I understand that you want to XXXXXX. Don't worry, I'll be happy to assist you.",
+    "__EMPTY_1": "Pwede ko po bang malaman ang Order ID ng item na concern ninyo? ",
+    "__EMPTY_2": "Salamat po sa pagbibigay ng inyong order ID. ",
+    "__EMPTY_3": "Okay lang po ba if I place you on hold for 2 minutes habang chine-check ko ang details ng concern ninyo? ",
+    "__EMPTY_4": "Salamat po. I'll check this po muna sa aming system. ",
+    "__EMPTY_5": "Salamat po sa inyong paghihintay. Maaari po ba kaming humingi ng karagdagang 2 minuto upang maayos naming ma-check ang concern ninyo? Saglit lang po ito at babalik po ako agad. ",
+    "__EMPTY_6": "Na subukan niyo na po bang i cancel via app po?",
+    "For paid orders visit kb article": "Maari ko po kayong gabayan sa pag-cancel ng inyong order. Narito po ang mga hakbang na maaari ninyong sundan",
+    "Check status Section 4": "Naiintindihan po namin na gusto niyo pong i-cancel ang inyong order XXXXXXXX. Upon checking, hindi po namin mapoprocess ang cancellation sa end namin, pero may option naman po kayo na i-refuse ang order kapag dineliver ito.",
+    "__EMPTY_7": "Naiintindihan po namin na gusto niyo pong i-cancel ang inyong order XXXXXXXX. Upon checking, hindi po namin mapoprocess ang cancellation sa end namin, pero may option naman po kayo na i-refuse ang order kapag dineliver ito.",
+    "__EMPTY_8": "Maari ko po kayong gabayan sa pag-cancel ng inyong order. Narito po ang mga hakbang na maaari ninyong sundan",
+    "__EMPTY_9": "Upon checking, the order po will be automatically canceled ng system kung hindi ito ma-ship ng seller within the day."
+  },
+  {
+    "EMAIL": "IN TRANSIT KB",
+    "rnjmst@gmail.com": 46107,
+    "For paid orders visit kb article": "Me Tab >> To Ship >> Select Order >> Cancel Order >> Confirm",
+    "Check status Section 4": "Please be aware din po na kung magcacancel po kayo ng dalawa or higit pang Cash on Delivery (COD) orders, pwede pong maging unavailable ang payment method na ito for 90 days. For further details, kindly refer to this guide: https://help.shopee.ph/portal/article/135000",
+    "__EMPTY_7": "Kapag naibalik na po sa seller ang item, ipo-process po namin ang refund niyo. Pakitake-note na lang po ng refund processing timelines na ito base sa payment method na ginamit niyo.",
+    "__EMPTY_8": "Me Tab >> To Ship >> Select Order >> Cancel Order >> Confirm",
+    "__EMPTY_9": "Solve the case"
+  },
+  {
+    "For paid orders visit kb article": "Kapag na-confirm na po ninyo ang cancellation, automatic na makakansela ang order sa system po.",
+    "__EMPTY_7": "Credit/Debit Card: Refund within 5-45 business days, credited to the respective credit/bank account.\n\nSPayLater: The refunded amount will be added to the buyer's available credit limit, with the adjustment reflecting on future billing\n\nSeaBank: Refund within 24-48 hours, processed to your SeaBank account.\nGCash/Maya: Refund within 24/48 hours, processed to your GCash/Maya account.\nOther non-COD payments: Refund within 24-48 hours, processed via ShopeePay."
+  }
+]

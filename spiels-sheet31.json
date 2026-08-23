@@ -1,0 +1,109 @@
+[
+  {
+    "__EMPTY_11": "SLA"
+  },
+  {
+    "Concern is NOT stated yet": "Concern has already been stated before Agent's opening spiel",
+    "Good morning XXXX. Kumusta!  I'm Ron 😊, from Shopee Philippines. How can I help?": "Good morning XXXX. Kumusta!  I'm Ron😊, from Shopee Philippines. How can I help?",
+    "__EMPTY_15": "You can expect an update within 24 to 48 hours po via email or Shopee app."
+  },
+  {
+    "GREETINGS": "SC",
+    "Concern is NOT stated yet": "/ack",
+    "Good morning XXXX. Kumusta!  I'm Ron 😊, from Shopee Philippines. How can I help?": "/orderid",
+    "__EMPTY_1": "/tyorderid",
+    "__EMPTY_2": "/hold",
+    "__EMPTY_3": "/tyhold",
+    "__EMPTY_4": "/tyholdex",
+    "__EMPTY_5": "/sbd",
+    "__EMPTY_6": "/beforeedd",
+    "⚠️QA REMINDER: With or without backlog, leave an internal note with a screenshot of the SPX backlog tracker that shows the last mile hub’s backlog status at the time of contact. (Markdown: SOP Compliance 10%)": "/dayofedd",
+    "__EMPTY_7": "/after | /prioexpe",
+    "__EMPTY_8": "/voucher",
+    "__EMPTY_9": "/exped",
+    "__EMPTY_10": "/doneexpe",
+    "__EMPTY_11": "/update",
+    "__EMPTY_12": "/email",
+    "__EMPTY_13": "/emailcon",
+    "__EMPTY_14": "/tyemail",
+    "__EMPTY_15": "/preend",
+    "__EMPTY_16": "/othercon",
+    "__EMPTY_17": "/outfordel",
+    "SOLUTION FORWARD DELIVERY": "/riderinfo",
+    "__EMPTY_18": "/datapriv"
+  },
+  {
+    "GREETINGS": "SCENARIO",
+    "__EMPTY": "CONCERN",
+    "Concern is NOT stated yet": "ACKNOWLEDGE",
+    "Good morning XXXX. Kumusta!  I'm Ron 😊, from Shopee Philippines. How can I help?": "ASK ORDER ID",
+    "__EMPTY_1": "THANKS ORDER ID",
+    "__EMPTY_2": "HOLD",
+    "__EMPTY_3": "THANKS HOLD",
+    "__EMPTY_4": "THANKS HOLD EXTEND",
+    "__EMPTY_5": "SHIP BY DATE",
+    "__EMPTY_6": "BEFORE EDD",
+    "⚠️QA REMINDER: With or without backlog, leave an internal note with a screenshot of the SPX backlog tracker that shows the last mile hub’s backlog status at the time of contact. (Markdown: SOP Compliance 10%)": "DAY OF EDD",
+    "__EMPTY_7": "AFTER EDD",
+    "__EMPTY_8": "GDD VOUCHER",
+    "__EMPTY_9": "EXPEDITE DELIVERY",
+    "__EMPTY_10": "DONE EXPEDITE",
+    "__EMPTY_11": "EXPECT UPDATE",
+    "__EMPTY_12": "ASK FOR EMAIL",
+    "__EMPTY_13": "CONFIRM EMAIL",
+    "__EMPTY_14": "THANKS EMAIL",
+    "__EMPTY_15": "PRE END",
+    "__EMPTY_16": "OTHER CONCERN",
+    "__EMPTY_17": "OUT FOR DELIVERY",
+    "SOLUTION FORWARD DELIVERY": "RIDER INFORMATION",
+    "__EMPTY_18": "DATA PRIVACY"
+  },
+  {
+    "GREETINGS": "DELIVERY FOLLOW UP",
+    "__EMPTY": "follow up kung nasaan na ang inyong order",
+    "Concern is NOT stated yet": "I understand that you have concerns regarding XXXXXXX po. No worries! I'd be more than happy to check on this for you.",
+    "Good morning XXXX. Kumusta!  I'm Ron 😊, from Shopee Philippines. How can I help?": "Pwede ko po bang malaman ang Order ID ng item na concern ninyo? ",
+    "__EMPTY_1": "Salamat po sa pagbibigay ng inyong order ID. ",
+    "__EMPTY_2": "Okay lang po ba if I place you on hold for 2 minutes habang chine-check ko ang details ng concern ninyo? ",
+    "__EMPTY_3": "Salamat po. I'll check this po muna sa aming system. ",
+    "__EMPTY_4": "Salamat po sa inyong paghihintay. Maaari po ba kaming humingi ng karagdagang 2 minuto upang maayos naming ma-check ang concern ninyo? Babalik po ako agad. ",
+    "__EMPTY_5": "I'm happy to inform you na confirmed na po sa system namin ang order nila. Binibigyan po natin si seller ng hanggang [SBDXXXXXXXXX] para maihanda and mapadala ang order niyo. The app has also sent a notification kay seller para maremind sila na may order sila na kailangan i-ship.",
+    "__EMPTY_6": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, your order has already XXXXXXXXXXXX. It’s currently in transit and still within the estimated delivery date, which is EDDDATE. ",
+    "⚠️QA REMINDER: With or without backlog, leave an internal note with a screenshot of the SPX backlog tracker that shows the last mile hub’s backlog status at the time of contact. (Markdown: SOP Compliance 10%)": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, there is an extended delivery date which is XXXXXXXX. Due to an unexpected backlogs based on the capacity and volume of assigned orders. Good thing, we have successfully submitted  a request to expedite your order. \n\n\nThank you po for patiently waiting. Upon checking our system, as of DATENOW, your order has already XXXXXXXXXXXX and it's on the day of estimated delivery date. Good thing, we have successfully submitted  a request to expedite your order. ",
+    "__EMPTY_7": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, your order is already beyond the estimated delivery date which is XXXXXXXXX. \n\n\n\nNo worries, you’re in the right hands—I’ll expedite your parcel to ensure it gets prioritized for delivery. 😊\n",
+    "__EMPTY_8": "We understand that your parcel was not delivered on time. We apologize for this inconvenience.\n\nTo make it up to you, you may claim a P50 discount voucher on the Order Details page. Thank you for your patience.",
+    "__EMPTY_9": "Gusto niyo po bang ipa-expedite ang order para mas mapabilis ang delivery?",
+    "__EMPTY_10": "Thank you for patiently waiting! I’ve successfully requested to expedite your parcel, and it is now prioritized for delivery.",
+    "__EMPTY_11": "Please expect an update within 24 to 48 hours via email or Shopee app po. 😊",
+    "__EMPTY_13": "Confirm ko lang po if ito pa rin yung active email address mo po, XXXXXXXEMAILXX? Gagamitin po namin ito para maipadala sa inyo ang mga importanteng updates at follow-up tungkol sa inyong concern.",
+    "__EMPTY_14": "Thank you po for confirming/providing. Please expect an update within 24 to 48 hours. 😊",
+    "__EMPTY_15": "May iba pa po ba kayong concerns?",
+    "__EMPTY_16": "No worries po. Sabihin niyo lang po ang iba niyong concern, and I’ll do my best to assist you.",
+    "__EMPTY_17": "Upon checking po your order is already XXwithin/beyond the estimated delivery date,  EDD. Good thing, it is now out for delivery po via XXCOURIERXX. Their delivery schedule is DAYS from HOURS.",
+    "SOLUTION FORWARD DELIVERY": "Your order is currently XXXXXXX and it's WITHINBEYOND the estimated delivery date. You may contact the rider using this phone number: XXXXXX. \nIt's possible that the rider who is assigned to deliver your order could change.\n\nIt's important to note that our riders might be occupied with driving or fulfilling other orders, which may make it difficult for them to answer your message or phone call. \n\nIt's essential to adhere to the regulations outlined in the Data Privacy Act of 2012 and refrain from any misuse of this information.",
+    "__EMPTY_18": "We regret to inform you that we are unable to provide the requested information in observation of the Data Privacy Act of 2012. You mentioned that you need to get the rider’s contact information because {reason}."
+  },
+  {
+    "⚠️QA REMINDER: With or without backlog, leave an internal note with a screenshot of the SPX backlog tracker that shows the last mile hub’s backlog status at the time of contact. (Markdown: SOP Compliance 10%)": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, your order is already beyond the estimated delivery date which is XXXXXXXXX. ",
+    "__EMPTY_11": "Please expect an update within 3 to 5 calendar days via email or Shopee app po. 😊",
+    "__EMPTY_14": "Thank you po for confirming/providing. Please expect an update within 3 to 5 calendar days. 😊"
+  },
+  {
+    "Concern is NOT stated yet": "Upon checking, your order was marked as delivered on [DATE], via [COURIER], which is within/beyond the estimated delivery date of [DATE]. To assist you further, we would like to verify the delivery details with you. Kindly answer the following questions:"
+  },
+  {
+    "Concern is NOT stated yet": "Have you tried reaching out to the rider to confirm the delivery?"
+  },
+  {
+    "Concern is NOT stated yet": "Are you still willing to receive the item?"
+  },
+  {
+    "Concern is NOT stated yet": "Can you confirm if someone else may have received the order on your behalf?"
+  },
+  {
+    "Concern is NOT stated yet": "Are you able to view the e-Proof of Delivery or any confirmation of successful delivery in your Shopee app?"
+  },
+  {
+    "Concern is NOT stated yet": "Can you confirm that the delivery address matches the location where you expected the parcel to be delivered?"
+  }
+]

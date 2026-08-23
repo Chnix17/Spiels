@@ -1,0 +1,57 @@
+[
+  {
+    "RRIT Eligibility for Local and Crossborder Sellers": "Seller Type",
+    "__EMPTY_1": "Parcel Location",
+    "__EMPTY_2": "Courier",
+    "__EMPTY_3": "Logistics Status",
+    "__EMPTY_4": "Buyer Quota",
+    "__EMPTY_5": "RR-IT",
+    "__EMPTY_6": "End Status"
+  },
+  {
+    "RRIT Eligibility for Local and Crossborder Sellers": "Local",
+    "__EMPTY": "Local",
+    "__EMPTY_1": "-",
+    "__EMPTY_2": "SPX\n(Standard Channel)",
+    "__EMPTY_3": "Before the parcel reaches Last Mile Hub",
+    "__EMPTY_4": "1x ONLY per order\n\nMax of 5 approved RRIT for Local in the last 30 days",
+    "__EMPTY_5": "Eligible",
+    "__EMPTY_6": "Parcel will be intercepted for RTS\n\n[Non-COD] Buyer will be refunded\n\n[COD] Order will be cancelled"
+  },
+  {
+    "__EMPTY_2": "SPX\n(Express Air Channel)",
+    "__EMPTY_3": "-",
+    "__EMPTY_4": "-",
+    "__EMPTY_5": "Not eligible",
+    "__EMPTY_6": "Proceed to delivery. \nNOTE: Buyer can file for returns once the parcel gets delivered"
+  },
+  {
+    "RRIT Eligibility for Local and Crossborder Sellers": "Crossborder",
+    "__EMPTY": "CB Locally Fulfilled \n\nCB FBS (Fulfilled by Shopee)",
+    "__EMPTY_1": "Parcel is in the Philippines",
+    "__EMPTY_2": "SPX",
+    "__EMPTY_3": "Before the parcel reaches Last Mile Hub",
+    "__EMPTY_4": "1x ONLY per order\n\nMax of 5 approved RRIT for CB in the last 30 days",
+    "__EMPTY_5": "Eligible",
+    "__EMPTY_6": "Parcel will be intercepted for RTS\n\n[Non-COD] Buyer will be refunded\n\n[COD] Order will be cancelled"
+  },
+  {
+    "__EMPTY": "Overseas",
+    "__EMPTY_1": "Parcel is in the Philippines",
+    "__EMPTY_2": "SPX",
+    "__EMPTY_3": "Before the parcel reaches Last Mile Hub"
+  },
+  {
+    "__EMPTY_2": "Other 3PL",
+    "__EMPTY_3": "Not eligible",
+    "__EMPTY_5": "Not eligible",
+    "__EMPTY_6": "Proceed to delivery. \nNOTE: Buyer can file for returns once the parcel gets delivered"
+  },
+  {
+    "__EMPTY_1": "Parcel is Overseas",
+    "__EMPTY_2": "SPX",
+    "__EMPTY_3": "Before the parcel reaches Last Mile Hub",
+    "__EMPTY_5": "Eligible",
+    "__EMPTY_6": "Parcel will be intercepted for RTS\n\n[Non-COD] Buyer will be refunded\n\n[COD] Order will be cancelled"
+  }
+]

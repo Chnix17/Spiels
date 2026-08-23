@@ -1,0 +1,351 @@
+[
+  {
+    "__EMPTY": "TRANSFERRED SPILL",
+    "08-23-2026": "Good day po. I'm Erone James from Shopee Philippines. Let me assist you po.",
+    "\\": "Before EDD with no movement for 8 days or more"
+  },
+  {
+    "__EMPTY": "HOLD",
+    "08-23-2026": "Would it be alright if I place you on hold for 1-2 minutes while I check the details of your concern?",
+    "\\": "Before EDD at LM hub with valid reason"
+  },
+  {
+    "__EMPTY": "THANK",
+    "08-23-2026": "Thank you for patiently waiting, po.",
+    "\\": "Before EDD ≥24 hours in LM hub",
+    "CASES TO PROCESS": "1972970282662318150",
+    "ISSUE": "expedite"
+  },
+  {
+    "__EMPTY": "APOLOGIZE",
+    "08-23-2026": "We apologize po for the experience ninyo ngayon po.",
+    "\\": "1 day before EDD but not yet in LM hub"
+  },
+  {
+    "08-23-2026": "I apologize po for the delayed response. ",
+    "\\": "Day of EDD but not yet out for delivery"
+  },
+  {
+    "__EMPTY": "REHOLD CHECK",
+    "08-23-2026": "Thank you for waiting po. I still need another 1-2 minutes to check the details thoroughly po.",
+    "\\": "After EDD not yet at LM hub but buyer is willing to wait"
+  },
+  {
+    "__EMPTY": "HOLD TO PROCESS",
+    "08-23-2026": "Thank you for waiting po. I will need 1-2 minutes po to process this po.",
+    "\\": "After EDD with no movement for 5 days or more"
+  },
+  {
+    "__EMPTY": "THANK YOU",
+    "08-23-2026": "No worries po sa order ninyo. Base sa nakikita ko po, maayos naman ang movement nito and I’m positive po na madedeliver ito sa inyo nang mas maaga pa kaysa inaasahan.",
+    "\\": "Out for delivery beyond 8PM"
+  },
+  {
+    "__EMPTY": "BEFORE EDD"
+  },
+  {
+    "08-23-2026": "Naiintindihan ko po ang inyong pag-aalala, and don’t worry po dahil sisiguraduhin namin na ma-monitor ito nang mabuti para masigurong makarating agad sa inyo sa lalong madaling panahon.",
+    "\\": " "
+  },
+  {
+    "__EMPTY": "DELIVERED BUT NOT RECEIVED",
+    "08-23-2026": "I truly understand po how concerning it is na na-tag na as delivered ang order ninyo pero hindi pa ninyo natatanggap.",
+    "\\": "This is not my intention po, and I do apologize for the stress this has caused you",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "__EMPTY": "RE-PICK UP",
+    "08-23-2026": "As for the pick up po, our partner courier will make another attempt to pick up your order within 2–3 days. Pero no worries po, kasi usually naman po, nag p-pick up po sila kinabukasan din.",
+    "\\": " ",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "__EMPTY": "SUPERVISOR",
+    "08-23-2026": "I understand that you wish to connect with our supervisor, to set a proper expectation po, you will be getting the same information from my supervisor.",
+    "\\": "I agree with you po, but at the moment the xxxxxxxxxxx are being set by the system, and we cannot bypass it.",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "08-23-2026": "I understand that you're requesting to speak with a supervisor. I'm confident in my ability to assist you, but if you would still like to speak with a supervisor, I will do my best to connect you. Do you mind if I try to help you first?",
+    "\\": "Please know that we are not denying you of the refund however, there are steps that we need to follow in order for your refund to progress accordingly. ",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "__EMPTY": "ASK EMAIL",
+    "08-23-2026": "As part of the process po, confirm ko lang if this is still your active email address po? #{Request Email}.",
+    "\\": "Rest assured that your feedback will not be neglected. ",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "__EMPTY": "CSAT SPIEL",
+    "08-23-2026": "Pagkatapos po ng chat na ito, may lalabas na maikling survey tungkol sa naging assistance ko sa inyo. Maraming salamat po.",
+    "\\": "Sorry po. Please disregard the message. ",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "08-23-2026": "After this chat ends po, there will be a survey as to how I assisted you today. Thank you po. ",
+    "\\": "I really appreciate you being vigilant in checking if the seller is legit po and sobrang smart and responsible move po ‘yan.",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "__EMPTY": "DISCONNECTION SPIEL",
+    "08-23-2026": "In case na ma disconnect po itong chat, you may still contact us back through the Shopee In-app case tracker. Upang makita ang inyong recent interactions, pindutin lang ang \"Me\" tab, then click on \"Help Center\" \"Top Ranked Enquires,\" and \"My Inquiries.\"",
+    "\\": "Apologize for the delayed reponse po.",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "08-23-2026": "Willing po ako na I-assist kayo sa inyong concern, kindly please response para po hindi ma auto-disconnect ng system ang chat po natin.",
+    "\\": "For further assistance, I will transfer you to the right department for further details of your concern. Please stay on the line lang po while I transfer you.",
+    "CASES TO PROCESS": "Since you did not receive your payment sa beyond time frame po. For further assistance, I will transfer you to the right department for further details of your concern. Please stay on the line lang po while I transfer you."
+  },
+  {
+    "08-23-2026": "I’m more than willing to assist you with your concern. Kindly respond so that our chat won’t be automatically disconnected by the system.",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "__EMPTY": "RIDER NOTE",
+    "08-23-2026": "I will put a note po sa order ninyo para ma basa ito ni rider. ",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "08-23-2026": "Ang note po natin ay \"Please deliver my parcel today, please answer my calls and message or call me instead. Thank you.\"",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "08-23-2026": "In addition po, I already put the note sa order ninyo po para mabasa ito ni rider sa app niya. ",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "08-23-2026": "Rest assured, I’ve added a note regarding the urgency of your order so it can be prioritized and received on time.",
+    "CASES TO PROCESS": " "
+  },
+  {
+    "08-23-2026": "Let me know if you want to proceed po so that we can process and please note that this is still subject for approval.",
+    "CASES TO PROCESS": "I understand your worry po. Sometimes delays happen due to unforeseen circumstances like high volume of parcels, routing issues, or hub congestion. That’s why kahit naka-schedule for today, minsan po naaapektuhan yung actual delivery."
+  },
+  {
+    "08-23-2026": "I do hope po for a positive response from the seller para maka proceed po tayo. ❤️"
+  },
+  {
+    "08-23-2026": "I understand where you're coming from po and thank you for understanding."
+  },
+  {
+    "__EMPTY": "EMPATHY",
+    "08-23-2026": "I understand your disappointment po and I would feel the same if this happens to me. But do allow me to help you in forwarding the urgency of this matter. ",
+    "__EMPTY_1": "LOB: Buyer-Logistics/RR"
+  },
+  {
+    "__EMPTY": "TICKET SLA",
+    "08-23-2026": "Please know po that what I have provided is just and estimated response time for the ticket I have requested. ",
+    "__EMPTY_1": "Concern: Provided all the possible resolution. Rider did not deliver"
+  },
+  {
+    "__EMPTY": "SET PROPER EXPECTATION",
+    "08-23-2026": "I understand the urgency of this item po however, I wanna make sure to provide you with an honest response as well. This will be reviewed first by our partner courier before the possible deployment. ",
+    "__EMPTY_1": "Case ID: 1975068946083332136",
+    "CASES TO PROCESS": "1975068946083332136"
+  },
+  {
+    "08-23-2026": "While I cannot guarantee an immediate delivery tomorrow po, I will put on note the urgency that you expressed to prompt our partner courier about your request.",
+    "__EMPTY_1": "TL: Carla Postrero"
+  },
+  {
+    "__EMPTY": "WITHIN SRW",
+    "08-23-2026": "Huwag kayong mag alala dahil ang ating item po natin ay within pa sa Shopee Guarantee period. Which means we can still request a return and refund."
+  },
+  {
+    "__EMPTY": "1D BEFORE EDD",
+    "08-23-2026": "Yes po. And I will make a follow-up highlighting that tomorrow will be the estimated delivery date. "
+  },
+  {
+    "__EMPTY": "EMPATHY",
+    "08-23-2026": "I'm with you on  this po, and we'll work on this together para ma-address natin ang concern mo dahil isa rin po akong buyer like you and felt so much the urgency of receiving this asap."
+  },
+  {
+    "__EMPTY": "EMAPTHY",
+    "08-23-2026": "I completely understand your concern po and nangyari rin ito sa akin before na nag return ako gamit ibang courier and naibalik naman po, kailangan lang po talaga natin maghintay as we are also following a process here."
+  },
+  {
+    "__EMPTY": "PRE END 2",
+    "08-23-2026": "I believe na explain ko na po sa inyo ang details for this one and aside from this, may ibang request pa po ba kayo?"
+  },
+  {
+    "__EMPTY": "GOING BACK TO THE ISSUE",
+    "08-23-2026": "Going back to the issue po, if you want us to have this processed completely po, let us do the process first and wait nalang po kayo sa update."
+  },
+  {
+    "__EMPTY": "ASSURANCE",
+    "08-23-2026": "Di naman ito isinasa-walang bahala namin, we are also making sure this is being monitored po para sa inyo upang maibalik na ito sa inyo sa lalong madaling panahon, give us enough time to complete the process lang po."
+  },
+  {
+    "08-23-2026": "I am trying my best to be transparent as possible lang po."
+  },
+  {
+    "08-23-2026": "Kasabay nito, nakikipag-coordinate din kami sa aming partner couriers para masigurong on-time ang delivery ng iyong mga orders."
+  },
+  {
+    "__EMPTY": "UPSET",
+    "08-23-2026": "It’s never our intention to leave you feeling this disappointed po and this chance lang po talaga ang hihingin ko so I can fix this po."
+  },
+  {
+    "08-23-2026": "I can see here naman po na nasa tamang movement ang order ninyo and positive po ako na marereceive ninyo ang inyong order on time or mas maaga po."
+  },
+  {
+    "__EMPTY": "UNFORSEEN ISSUE",
+    "08-23-2026": "Your parcel is expected to experience a delay due to unforeseen circumstances. Please be assured that we are working diligently to resolve the issue as quickly as possible.",
+    "__EMPTY_4": "I want to provide you an acurate information po, currently your order is not yet in the Philippines po and we don't have the option to file a request to expedite the delivery po.🙏"
+  },
+  {
+    "__EMPTY": "within",
+    "08-23-2026": "Out for Delivery - Courier Operational Days / Hours"
+  },
+  {
+    "__EMPTY": 45936
+  },
+  {
+    "__EMPTY": "J & T Express",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via J & T Express. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "Flash Express",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via Flash Express. Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "SPX Express",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via SPX Express. Ang delivery schedule po nila ay 8:00 AM - 7:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 7:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "YTO Express",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via YTO Express. Ang delivery schedule po nila ay 9:00 AM - 6:00 PM from Monday to Saturday (including holidays).",
+    "__EMPTY_4": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)"
+  },
+  {
+    "__EMPTY": "WSI (Metro Manila)",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Metro Manila). Ang delivery schedule po nila ay 8:00 AM - 8:00 PM from Monday to Sunday.",
+    "__EMPTY_4": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "XDE Logistics",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via XDE Logistics. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "2GO",
+    "__EMPTY_4": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "WSI (Visayas)",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via 2GO. Ang delivery schedule po nila ay 8:00 AM - 6:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "7:00 AM - 9:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "WSI (Mindanao)",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date, 10-06-2025. It is now out for delivery po via WSI (Mindanao). Ang delivery schedule po nila ay 8:00 AM - 5:00 PM from Monday to Saturday.",
+    "__EMPTY_4": "8:00 AM - 5:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "OUT FOR DELIVERY SPIEL",
+    "08-23-2026": "For this po, understandable po na minsan hindi agad nakakasagot ang rider sa tawag o text, kasi possible po na nasa biyahe sila o nagde-deliver pa ng ibang parcels."
+  },
+  {
+    "08-23-2026": "Safety din po nila ang priority habang nagda-drive, kaya hindi rin sila agad makareply. ",
+    "ISSUE": "Since you want your refund to be credited to Gcash po and it is already credited to your ShopeePay, I will transfer you to the right department for further assistance."
+  },
+  {
+    "08-23-2026": "Rest assured po na once available sila, gagawin naman nila ang best para makontak kayo or maihatid ang order."
+  },
+  {
+    "08-23-2026": "There’s a possibility po that our riders are working overtime po para ma-meet nila ang quota nila for today. Pasensya na po for any inconvenience."
+  },
+  {
+    "08-23-2026": "No worries po within pa naman po sa kanilang delivery time po, possible po na mag contact na ang rider maya-maya po."
+  },
+  {
+    "08-23-2026": "1972550968374968416",
+    "\\": "Upon checking po, since there has been tagged as delivery rider has been assigned , the rider's information is not yet available pa po. But no worries, once out for delivery na po ito, you can reach us back again po to ask for the rider's information. 😊"
+  },
+  {
+    "__EMPTY": "Order Created",
+    "__EMPTY_1": "ACL",
+    "CASES TO PROCESS": "Before EDD",
+    "ISSUE": "Day of EDD",
+    "__EMPTY_2": "After EDD",
+    "__EMPTY_4": 45937,
+    "__EMPTY_5": "<<== Enter EDD"
+  },
+  {
+    "__EMPTY": "B66=\"Thank you for patienly waiting po. Upon checking po, as of \"& TEXT($B$1,\"mm-dd-yyyy\") &\", your order is created on XXXXXXXX. It is within the Ship By Date na XXXXXXX.\"",
+    "08-23-2026": "No worries po 😊, we’ll see to it na ma-inform si seller about your request for shipment updates. Rest assured po, lagi silang napa-paalalahanan tungkol sa mga orders nila, kaya makakaasa kayo na maaasikaso po agad ang parcel ninyo.",
+    "\\": "Please know po na priority namin ang order ninyo at tuloy-tuloy po namin mino-monitor ang progress nito. Naiintindihan ko rin po ang frustration ninyo tungkol sa status ng order, and I truly appreciate your patience.",
+    "__EMPTY_1": "Yes po, mag auto canceled ito ng system on or before XXXXXXXXXXXXX kaya I can assure you din that the seller is consistently notified about the orders they need to fulfill para ma iwasan ang pag cancel sa order and, ensuring they stay on top of their responsibilities.",
+    "CASES TO PROCESS": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of 08-23-2026, your order has departed from sorting facility. It is within the updated estimated delivery date, which is 10-07-2025.",
+    "ISSUE": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of 08-23-2026, your order has departed from sorting facility. It is on the day of the estimated delivery date, which is 10-07-2025.",
+    "__EMPTY_2": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of 08-23-2026, your order has departed from sorting facility. It is already beyond the estimated delivery date, which is 10-07-2025.",
+    "__EMPTY_4": "has departed from sorting facility",
+    "__EMPTY_5": "<<== Enter status",
+    "__EMPTY_6": "Delivery driver has been assigned"
+  },
+  {
+    "__EMPTY": "Request to Cancel Order",
+    "08-23-2026": "DELIVERED BUT NO RR",
+    "\\": "Delivered but not received",
+    "CASES TO PROCESS": "FAILED DELIVERY ATTEMPT",
+    "__EMPTY_4": 45935,
+    "__EMPTY_5": 45935,
+    "__EMPTY_6": "<<== Enter EDD // attempt date"
+  },
+  {
+    "__EMPTY": "We understand po that you want to request a cancellation for order XXXXXXXXX. Upon checking, hindi po namin ma-process ang cancellation from our end. Don’t worry po, you still have the option to refuse the order once it is delivered.",
+    "08-23-2026": "Thank you for patiently waiting. Upon checking, your order was delivered on XXXXXXX, via XXXXXX, which is within the estimated delivery date of XXXXX and is within the Shopee Returns Window.",
+    "\\": "Thank you for patiently waiting. Upon checking, your order was tagged as delivered on XXXXXXX, via XXXXXX, which is within the estimated delivery date of XXXXX.",
+    "__EMPTY_1": "Thank you for patiently waiting. Upon checking, your order was tagged as delivered on XXXXXXX, via XXXXXX, which is beyond the estimated delivery date of XXXXX.",
+    "CASES TO PROCESS": "Thank you for patiently waiting po. Your order is within the estimated delivery date which is 10-05-2025. I can see here that there was a recent delivery attempt on 10-05-2025, but it failed due to Delivery attempt was unsuccessful :Recipient Missed Delivery.",
+    "ISSUE": "Thank you for patiently waiting po. Your order is within the estimated delivery date which is 10-05-2025. I can see here that there was a recent delivery attempt on 10-05-2025, but it failed due to Delivery attempt was unsuccessful :Recipient Missed Delivery.",
+    "__EMPTY_2": "I understand po na you’re requesting for the contact number ng rider na previously assigned sa delivery ninyo. Paalala lang po, there’s a possibility na ibang rider na po ang ma-assign for the re-delivery attempt.",
+    "__EMPTY_4": "Delivery attempt was unsuccessful :Recipient Missed Delivery",
+    "__EMPTY_6": "<<== Enter reason"
+  },
+  {
+    "__EMPTY": "Rider Report",
+    "\\": "SLA (UPDATE - TASK)",
+    "CASES TO PROCESS": "REQUEST REDELIVERY",
+    "ISSUE": "REDELIVERY ATTEMPT"
+  },
+  {
+    "__EMPTY": "How do you want me to proceed with the rider po?",
+    "08-23-2026": "Since we don't tolerate this kind of behavior sa rider po, do you want to file a complaint to the rider? ",
+    "\\": "Please anticipate for an update within 24 to 48 hours via Shopee app or Email.",
+    "__EMPTY_1": "Please anticipate for an update within 24 to 72 hours via Shopee app or Email.",
+    "CASES TO PROCESS": "For this po, I’ll file a request to redeliver your order but to set proper expectation lang po, it will still go through a quick review, pero don’t worry po kasi usually mabilis naman itong napaprocess.",
+    "ISSUE": "As for the delivery po, our partner courier will make another attempt to redeliver your order within 2–3 days. Pero no worries po, kasi usually naman po, nagre-redeliver sila kinabukasan din. Please keep your lines open for a possible call or text from the rider.",
+    "__EMPTY_2": "Rider’s name: Mark Andrei Ibañez Carminada\nRider ID:NA\nDetails of the complaint raised: The customer was not contacted by the rider yet the order was tagged as failed delivery due to customer unreachable."
+  },
+  {
+    "__EMPTY": "Request for Rider's Information",
+    "08-23-2026": "Input number here ===>>>",
+    "\\": 9368985531,
+    "__EMPTY_1": "MISROUTE"
+  },
+  {
+    "__EMPTY": "/",
+    "08-23-2026": "And also it's essential to adhere to the regulations outlined in the Data Privacy Act of 2012 and refrain from any misuse of this information po.",
+    "__EMPTY_1": "We completely understand how frustrating it can be to see the parcel’s location constantly changing or updating without clear progress. "
+  },
+  {
+    "__EMPTY": "Please be reminded po, it's possible that the rider who is assigned to deliver your order could change. ",
+    "08-23-2026": "For your convenience, you may also request the rider’s contact information from Pixie, Shopee’s virtual assistant, by following these steps:\n \n1. Go to Me tab, then under My Purchases, tap To Receive\n2. Select “Track Order” under the order you want to check",
+    "__EMPTY_1": "Please know that this often happens because of how carriers scan packages at different checkpoints or transfer hubs. "
+  },
+  {
+    "__EMPTY": "It's important to note that our riders might be occupied with driving or fulfilling other orders, which may make it difficult for them to answer your message or phone call.",
+    "08-23-2026": "3. Tap the Customer Service icon (🎧) to chat with Pixie\n4. Type in or select “How do I contact the assigned rider/courier of my parcel?”\n5. Pixie will display the driver’s contact number.",
+    "__EMPTY_1": "While it might seem like the parcel is going in circles, it’s usually moving through the normal delivery process."
+  },
+  {
+    "__EMPTY": "YTO Tracking Website",
+    "08-23-2026": "For future reference, you may visit their tracking website. https://www.ytoexpress.ph/trackTrace"
+  }
+]

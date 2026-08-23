@@ -1,0 +1,15 @@
+[
+  {
+    "HOLD CHAT": "Pwede ko po bang i-hold ang chat na ito for 1–2 minutes habang chine-check ko ang status ng order ninyo?",
+    "RIDER INFORMATION": "I understand po na gusto ninyong makuha ang contact details ng rider. However, upon checking, your order is still in transit to [insert location, e.g., Crossborder Warehouse], kaya po hindi pa available sa system ang contact information ng rider. Don’t worry po—once the order is out for delivery, you may receive updates including the rider’s details. You can also monitor the tracking page for real-time updates."
+  },
+  {
+    "RIDER INFORMATION": "I understand po na gusto ninyong makuha ang contact details ng rider. However, upon checking, your order is still in transit to [insert location, e.g., Crossborder Warehouse], kaya po hindi pa available sa system ang contact information ng rider. Don’t worry po—once the order is out for delivery, you may receive updates including the rider’s details. You can also monitor the tracking page for real-time updates."
+  },
+  {
+    "RIDER INFORMATION": "the rider’s contact information is not yet available in our system."
+  },
+  {
+    "RIDER INFORMATION": "No worries, I will be more than happy to check that information for you."
+  }
+]

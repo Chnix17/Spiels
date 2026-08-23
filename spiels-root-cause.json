@@ -1,0 +1,448 @@
+[
+  {
+    "TITLE": " ",
+    "DESCRIPTION": "Good day po. I'm Erone James from Shopee Philippines. Let me assist you po.",
+    "HELP CENTER LINK": "REPORT USER",
+    "__EMPTY_2": "You may refer to this help center article on how to report a user: https://help.shopee.ph/portal/4/article/83406",
+    "__EMPTY_3": "Select the Chat icon > select the relevant chat > select the kebab icon > Report this user > select a Reason > provide necessary details > Report."
+  },
+  {
+    "TITLE": "THANK",
+    "DESCRIPTION": "Thank you for patiently waiting, po.",
+    "HELP CENTER LINK": "RETURN/REFUND",
+    "__EMPTY_2": "For more details on how tong you will receive the refund, you may use this link in help center: https://help.shopee.ph/portal/4/article/81271"
+  },
+  {
+    "TITLE": "APOLOGIZE",
+    "DESCRIPTION": "We apologize po for the experience ninyo ngayon po.",
+    "HELP CENTER LINK": "VIA SELF ARRANGE",
+    "__EMPTY_2": "For guidance on how to return via Self Arrange, you may refer to this hep center article: https://help.shopee.ph/portal/4/article/81416"
+  },
+  {
+    "TITLE": "REHOLD CHECK",
+    "DESCRIPTION": "Thank you for waiting po. I still need another 1-2 minutes to check the details thoroughly po.",
+    "HELP CENTER LINK": "SHOPEE SRW",
+    "__EMPTY_2": "To know more about Shopee Returns Window, you may refer to this help center article: https://help.shopee.ph/portal/4/article/80957"
+  },
+  {
+    "TITLE": "HOLD TO PROCESS",
+    "DESCRIPTION": "Thank you for waiting po. I will need 1-2 minutes po to process this po."
+  },
+  {
+    "d": "DELIVERY ",
+    "TITLE": "SHIP BY DATE",
+    "DESCRIPTION": "I'm happy to inform you na confirmed na po sa system namin ang order nila. Binibigyan po natin si seller ng hanggang [SBDXXXXXXXXX] para maihanda and mapadala ang order niyo. The app has also sent a notification kay seller para maremind sila na may order sila na kailangan i-ship.",
+    "HELP CENTER LINK": "Courier Operational Days / Hours"
+  },
+  {
+    "TITLE": "BEFORE EDD",
+    "DESCRIPTION": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of DATENOW, your order XXXXXXXX. It is still within the estimated delivery date, which is EDDDATE.",
+    "HELP CENTER LINK": "J & T Express",
+    "__EMPTY_1": "8:00 AM - 6:00 PM from Monday to Sunday",
+    "__EMPTY_2": "J & T Express. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Sunday."
+  },
+  {
+    "TITLE": "DAY OF EDD",
+    "DESCRIPTION": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of DATENOW, your order XXXXXXXX. It is already on the day of the estimated delivery date, which is EDDDATE.",
+    "HELP CENTER LINK": "Flash Express",
+    "__EMPTY_1": "8:00 AM - 8:00 PM from Monday to Sunday",
+    "__EMPTY_2": "Flash Express. Their delivery schedule is 8:00 AM - 8:00 PM from Monday to Sunday."
+  },
+  {
+    "TITLE": "AFTER EDD",
+    "DESCRIPTION": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of DATENOW, your order XXXXXXXX. It is already beyond the estimated delivery date, which is EDDDATE.",
+    "HELP CENTER LINK": "SPX Express",
+    "__EMPTY_1": "8:00 AM - 7:00 PM from Monday to Saturday",
+    "__EMPTY_2": "SPX Express. Their delivery schedule is 8:00 AM - 7:00 PM from Monday to Saturday"
+  },
+  {
+    "TITLE": "DELIVERED BUT NOT YET RECEIVED",
+    "DESCRIPTION": "Thank you for patiently waiting. Upon checking, your order was tagged as delivered on XXXXXXX, via XXXXXX, which is within the estimated delivery date of XXXXX.",
+    "HELP CENTER LINK": "YTO Express",
+    "__EMPTY_1": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)",
+    "__EMPTY_2": "YTO Express. Their delivery schedule is 9:00 AM - 6:00 PM from Monday to Saturday (including holidays)."
+  },
+  {
+    "TITLE": "DELIVERED BUT NOT YET RECEIVED",
+    "DESCRIPTION": "Since we don't tolerate this kind of behavior sa rider po, do you want to file a complaint to the rider? ",
+    "HELP CENTER LINK": "WSI (Metro Manila)",
+    "__EMPTY_1": "8:00 AM - 8:00 PM from Monday to Sunday",
+    "__EMPTY_2": "WSI (Metro Manila). Their delivery schedule is 8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "TITLE": "OUT FOR DELIVERY WITHIN EDD",
+    "DESCRIPTION": "Thank you for patiently waiting. Upon checking po your order is within the estimated delivery date,  XXXXXXXX. It is now out for delivery po via XXXXXXXX.",
+    "HELP CENTER LINK": "XDE Logistics",
+    "__EMPTY_1": "8:00 AM - 6:00 PM from Monday to Saturday",
+    "__EMPTY_2": "XDE Logistics. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Saturday."
+  },
+  {
+    "TITLE": "OUT FOR DELIVERY BEYONDEDD",
+    "DESCRIPTION": "Thank you for patiently waiting. Upon checking po your order is already beyond the estimated delivery date,  XXXXXXXX. It is now out for delivery po via XXXXXXXX.",
+    "HELP CENTER LINK": "2GO",
+    "__EMPTY_1": "8:00 AM - 6:00 PM from Monday to Saturday",
+    "__EMPTY_2": "2GO. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Saturday."
+  },
+  {
+    "TITLE": "DELIVERED BUT NO RR REQUEST",
+    "DESCRIPTION": "Thank you for patiently waiting po. Upon checking here po, your order has been delivered on XXXXXXXXXX within the estimated delivery date which is XXXXXXX.",
+    "HELP CENTER LINK": "WSI (Visayas)",
+    "__EMPTY_1": "7:00 AM - 9:00 PM from Monday to Saturday",
+    "__EMPTY_2": "WSI (Visayas). Their delivery schedule is 7:00 AM - 9:00 PM from Monday to Saturday."
+  },
+  {
+    "DESCRIPTION": "Thank you for patiently waiting po. Upon checking here po, your order has been delivered on XXXXXXXXXX beyond the estimated delivery date which is XXXXXXX.",
+    "HELP CENTER LINK": "WSI (Mindanao)",
+    "__EMPTY_1": "8:00 AM - 5:00 PM from Monday to Saturday",
+    "__EMPTY_2": "WSI (Mindanao). Their delivery schedule is 8:00 AM - 5:00 PM from Monday to Saturday."
+  },
+  {
+    "TITLE": "REQUEST TO CANCEL ORDER",
+    "DESCRIPTION": "We understand that you want to request cancellation for order, XXXXXXXXX. Upon checking, as much as I love for your order to be cancelled po. We are unable to process the cancellation from our end, however, you have the option to refuse the order upon delivery.",
+    "HELP CENTER LINK": "I'm with you on  this po, and we'll work on this together para ma-address natin ang concern mo dahil isa rin po akong buyer like you and felt so  much the urgency of receiving this asap."
+  },
+  {
+    "TITLE": "FRAUD CAUSE",
+    "DESCRIPTION": "Den Maris Toñacao",
+    "HELP CENTER LINK": "I completely understand your concern po and nangyari rin ito sa akin before na nag return ako gamit ibang courier and naibalik naman po, kailangan lang po talaga natin maghintay as we are also following a process here."
+  },
+  {
+    "TITLE": "ORDER IS CREATED",
+    "DESCRIPTION": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of DATENOW, your order is created on XXXXXXXX. It is within the Ship By Date which is XXXXXXX.",
+    "HELP CENTER LINK": "I believe na explain ko na po sa inyo ang details for this one and aside from this, may ibang request pa po ba kayo?"
+  },
+  {
+    "DESCRIPTION": "Thank you po for patiently waiting. Just to confirm the status of your order, upon checking our system, as of DATENOW, your order is created on XXXXXXXX. It is within the Ship By Date which is XXXXXXX.",
+    "HELP CENTER LINK": "Going back to the issue po, if you want us to have this processed completely po, let us do the process first and wait nalang po kayo sa update."
+  },
+  {
+    "TITLE": "cance",
+    "DESCRIPTION": "Since we don't tolerate this kind of behavior sa rider po, do you want to file a complaint to the rider? ",
+    "HELP CENTER LINK": "Di naman ito isinasa-walang bahala namin, we are also making sure this is being monitored po para sa inyo upang maibalik na ito sa inyo sa lalong madaling panahon, give us enough time to complete the process lang po."
+  },
+  {
+    "DESCRIPTION": "Thank you for patiently waiting po. Your order is within the estimated delivery date which is XXXXXXXX. I can see here that there was a recent delivery attempt on XXXXXX, but it failed due to XXXXXXXXXX.",
+    "HELP CENTER LINK": "I completely understand your concern po and nangyari rin ito sa akin before na nag return ako gamit ibang courier and naibalik naman po, kailangan lang po talaga natin maghintay as we are also following a process here."
+  },
+  {
+    "DESCRIPTION": "Thank you for patiently waiting po. Your order is beyond the estimated delivery date which is XXXXXXXX. I can see here that there was a recent delivery attempt on XXXXXX, but it failed due to XXXXXXXXXX.",
+    "HELP CENTER LINK": "I am trying my best to be transparent as possible lang po. I don't want to give false hopes in this order po since this is the current situation of your parcel po."
+  },
+  {
+    "TITLE": "Have you coordinated with the rider po ba?",
+    "DESCRIPTION": "I understand that you're requesting the contact number of the rider previously assigned to your delivery po. Please be informed that there is a possibility a different rider will be assigned for re-delivery.",
+    "HELP CENTER LINK": "It’s never our intention to leave you feeling this disappointed po and this chance lang po talaga ang hihingin ko so I can fix this po."
+  },
+  {
+    "DESCRIPTION": "May I ask if na contact na po ba ninyo si rider regarding this po?",
+    "HELP CENTER LINK": "Zillah Ricel Tumulak"
+  },
+  {
+    "TITLE": "I can give you the rider's number naman po if you want.",
+    "DESCRIPTION": "You may contact the rider using this phone number: XXXXXXXXXX.",
+    "HELP CENTER LINK": "I will put a note po sa order ninyo para ma basa ito ni rider. "
+  },
+  {
+    "DESCRIPTION": "Please be reminded po, it's possible that the rider who is assigned to deliver your order could change. ",
+    "HELP CENTER LINK": "Ang note po natin ay \"Please deliver my parcel today, please answer my calls and message or call me instead. Thank you.\""
+  },
+  {
+    "DESCRIPTION": "It's important to note that our riders might be occupied with driving or fulfilling other orders, which may make it difficult for them to answer your message or phone call.",
+    "HELP CENTER LINK": "In addition po, I already put the note sa order ninyo po para mabasa ito ni rider sa app niya. "
+  },
+  {
+    "TITLE": "I can check naman po the rider's information here, would you like to have it?",
+    "DESCRIPTION": "And also it's essential to adhere to the regulations outlined in the Data Privacy Act of 2012 and refrain from any misuse of this information po.",
+    "HELP CENTER LINK": "Your parcel is expected to experience a delay due to unforeseen circumstances. Please be assured that we are working diligently to resolve the issue as quickly as possible."
+  },
+  {
+    "DESCRIPTION": "For your convenience, you may also request the rider’s contact information from Pixie, Shopee’s virtual assistant, by following these steps:\nGo to Me tab, then under My Purchases, tap To Receive.\nSelect “Track Order” under the order you want to check.",
+    "__EMPTY_2": "For guidance on how to return via Self Arrange, you may refer to this hep center article: https://help.shopee.ph/portal/4/article/81416"
+  },
+  {
+    "DESCRIPTION": "Tap the Customer Service icon (🎧) to chat with Pixie.\nType in or select “How do I contact the assigned rider/courier of my parcel?”\nPixie will display the driver’s contact number."
+  },
+  {
+    "TITLE": "SELF ARRANGE",
+    "DESCRIPTION": "We understand that only the Self-Arrange option is available for your return, even though your address is serviceable by SPX Pick-up. We sincerely apologize for this inconvenience. ",
+    "HELP CENTER LINK": "You will be the one to choose po what courier will get your return parcel."
+  },
+  {
+    "DESCRIPTION": "For now, we recommend that you cancel and re-raise your Return/Refund request the next day. If you are unable to re-raise RR, please contact our Shopee Live Chat. ",
+    "HELP CENTER LINK": "Yes po ikaw po muna yong magbabayad ng shipping fee. However, you don't have to worry as you will be refunded."
+  },
+  {
+    "DESCRIPTION": "There are places po kasi na hindi available ang pick up po. It is system generated po kasi depending on the place.",
+    "HELP CENTER LINK": "Just make sure to keep your resibo and reach out to us once ma return na po."
+  },
+  {
+    "DESCRIPTION": "For self arrange po, you can request to pick up the parcel naman po sa inyong convenient courier para mag book ng pick up po."
+  },
+  {
+    "DESCRIPTION": "Make sure lang natin to upload the Airway Bill po."
+  },
+  {
+    "TITLE": "ESCALATE PICK UP OPTION",
+    "DESCRIPTION": "Regarding this po, I will escalate this to the assigned team po to further follow up this case po for possible pick up option po. "
+  },
+  {
+    "DESCRIPTION": "Detailed concerns: The buyer wants to possibly have pick up option as it is not available on their return method."
+  },
+  {
+    "DESCRIPTION": "Rest assured, our assigned team is doing their best to handle and resolve your concern as soon as possible."
+  },
+  {
+    "DESCRIPTION": "After this chat ends po, there will be a survey as to how assisted you today. Thank you po. "
+  },
+  {
+    "DESCRIPTION": "I hope I made you smile today and ease the feeling you are feeling right now. My pleasure to assist you today. Is there anything else po?"
+  },
+  {
+    "TITLE": "WITHDRAW REPORT AGAINST THE RIDER",
+    "DESCRIPTION": "May I by the way know po as to why you wanted to withdraw your report sa rider to confirm and attach na rin ito sa follow up to lift the report po."
+  },
+  {
+    "TITLE": "ESCALATE",
+    "DESCRIPTION": "Regarding this po, I will escalate this to the assigned team po to further follow up this case po for possible pick up option po. "
+  },
+  {
+    "TITLE": "UPDATE SLA",
+    "DESCRIPTION": "But  I have to set proper expectation po that this may take 24 to 48 hours. However, I will still make sure na ma urgent ito for possible earlier update po."
+  },
+  {
+    "TITLE": "SUPERVISOR",
+    "DESCRIPTION": "I understand that you wish to connect with our supervisor, to set a proper expectation po, you will be getting the same information from my supervisor."
+  },
+  {
+    "DESCRIPTION": "I understand that you're requesting to speak with a supervisor. I'm confident in my ability to assist you, but if you would still like to speak with a supervisor, I will do my best to connect you. Do you mind if I try to help you first?"
+  },
+  {
+    "TITLE": "CONFIRM ORDER ID",
+    "DESCRIPTION": "May I confirm po if this is the right Order ID you have concerns with? "
+  },
+  {
+    "TITLE": "RIDER REPORT",
+    "DESCRIPTION": "How do you want me to proceed with the rider po?"
+  },
+  {
+    "DESCRIPTION": "Thank you for patiently waiting po. I already filed a report po against the rider. "
+  },
+  {
+    "DESCRIPTION": "If the rider is proven guilty, there will be a specific sanction on what he did po."
+  },
+  {
+    "DESCRIPTION": "Rest assured po, our assigned team is doing their best to handle and resolve your concern as soon as possible."
+  },
+  {
+    "DESCRIPTION": "Since we don't tolerate this kind of behavior sa rider po, do you want to file a complaint to the rider? "
+  },
+  {
+    "DESCRIPTION": "However, due to the rider's behaviour, I'll relay this to our higher management so that they can discipline and give a sanction to our rider for his behaviour. We sincerely apologise for the inconvenience that it caused you."
+  },
+  {
+    "DESCRIPTION": "Upon checking the parcel is already return to sender on our end. "
+  },
+  {
+    "DESCRIPTION": "Please know po that the courier will not be reflected on the app po since it is a self-booking option, you can directly visit the website of your preferred courier. "
+  },
+  {
+    "DESCRIPTION": "Rest assured po na once validated na, the refund will be processed na po."
+  },
+  {
+    "DESCRIPTION": "I assure you na we'll keep on monitoring the situation for you po."
+  },
+  {
+    "DESCRIPTION": " Please keep your lines open for a possible call or text from the rider."
+  },
+  {
+    "DESCRIPTION": "Since this is self arrange po, the tracking number will be provided by the chosen courier and then you can upload it sa app."
+  },
+  {
+    "DESCRIPTION": "I already processed the request on your behalf, let me know if you can see in on your app."
+  },
+  {
+    "TITLE": "NONLOG TRANSFER",
+    "DESCRIPTION": "Since you did not receive your payment sa beyond time frame po. For further assistance, I will transfer you to the right department for further details of your concern. Please stay on the line lang po while I transfer you."
+  },
+  {
+    "TITLE": "BACKLOG",
+    "DESCRIPTION": "Ang backlog po, ibig sabihin nito ay mga tasks o orders na hindi pa natatapos o na-process. Parang pila po siya ng mga ginagawa namin na kailangan munang tapusin bago makapunta sa susunod. Minsan, dahil sa dami ng trabaho o ibang dahilan, nagkakaroon tayo ng backlog. Pero huwag po kayo mag-alala, ginagawa namin ang lahat para maayos at matapos agad ang mga backlog"
+  },
+  {
+    "d": "RETURN/REFUND",
+    "TITLE": "REQUESTED",
+    "DESCRIPTION": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is currently requested. ",
+    "__EMPTY": "For now po, since you requested in today, your request will be reviewed by our Return/Refund Team within 24 to 48 hours. Possible na mas maaga pa sa given time."
+  },
+  {
+    "__EMPTY": "For more information on the status of your refund request, you may check our Help Center Article: https://help.shopee.ph/portal/4/article/81241."
+  },
+  {
+    "TITLE": "PROCESSING",
+    "DESCRIPTION": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is currently processing. ",
+    "__EMPTY": "For now po, the Return/Refund team are awaiting your submission of order return details. Please ensure that return details are submitted po within 5 days to avoid cancellation of your request."
+  },
+  {
+    "TITLE": "JUDGING",
+    "DESCRIPTION": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is currently judging.",
+    "__EMPTY": "For now po, our assigned team is currently investigating or validating the result. Kindly wait nalang po natin within 24 to 48 hours po. Possible na mas maaga pa sa given time."
+  },
+  {
+    "TITLE": "ACCEPTED",
+    "DESCRIPTION": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is now accepted.",
+    "__EMPTY": "We apologize po for the inconvenince po. No worries po, your in the right hand, I will follow this one po. "
+  },
+  {
+    "TITLE": "CLOSED",
+    "DESCRIPTION": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is now closed.",
+    "__EMPTY": "I understand that you want to re-raise RR request. Upon checking, your request has been cancelled as you were not able to return the item on time. We highly recommend reaching out to the seller so they can help address your concerns."
+  },
+  {
+    "__EMPTY": "I understand that you want to re-raise RR request. Upon checking, we have cancelled your request as you were unable to return the item on time. Currently, requests for Return/Refunds are only available within the Shopee Returns Window. We highly recommend reaching out to the seller so they can help address your concerns."
+  },
+  {
+    "TITLE": "SELLER DISPUTE",
+    "DESCRIPTION": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is now Seller Dispute.",
+    "__EMPTY": "Upon checking here po, the seller received the returned parcel on XXXXXXXX. Binibigyan po natin si seller ng 3 to 5 working days to review the parcel po."
+  },
+  {
+    "TITLE": "CANCELLED",
+    "DESCRIPTION": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is now cancelled. ",
+    "__EMPTY": "Since your previous request was cancelled due to incorrect reason, please submit another refund request using the correct reason provided on Discuss Page. "
+  },
+  {
+    "__EMPTY": "Since your previous requests were cancelled, please contact the Seller directly on how to process your refund request. "
+  },
+  {
+    "__EMPTY": "Since your previous request was cancelled by our courier for failed pick up of your order for return, please submit another refund request for the same reason."
+  },
+  {
+    "DESCRIPTION": "Rest assured that you will be provided naman an update sa app or directly po sa inyong email. Also investigation on each department may take may take longer than we expected po.",
+    "HELP CENTER LINK": " to avoid cancellation of"
+  },
+  {
+    "TITLE": "CONFIRMATION",
+    "DESCRIPTION": "Thank you po for you confirmation and cooperation ninyo, hindi ito magiging possible nang wala ang iyong kooperasyon. Thank you po talaga sa sa paglalaan ng iyong oras para dito."
+  },
+  {
+    "TITLE": "DISCUSS PAGE",
+    "DESCRIPTION": "In the meantime, please continue monitoring the ‘Discuss’ page in the Return/Refund details of your order para makita po natin kaagad ang response nila. Thank you for your patience and understanding po."
+  },
+  {
+    "TITLE": "FILED EXPEDITE RR",
+    "DESCRIPTION": "I already filed an expedited return/refund on this case. To set a proper expectation please check your \"order’s Return/Refund details\" sa may \"Discuss\" page po."
+  },
+  {
+    "TITLE": "FILE RR WITHIN SRW",
+    "DESCRIPTION": "No worries po, you may file a request to return/refund for your order po. Since it is still within the Shopee Return Window."
+  },
+  {
+    "TITLE": "BEYOND SRW",
+    "DESCRIPTION": "I can see here po that it is already beyond the Shopee Returns Window. Therefore, it is not available for request to return/refund.",
+    "HELP CENTER LINK": "Since the payment was already released to the seller po. Only seller has control of this."
+  },
+  {
+    "DESCRIPTION": "As much as I’d love to help you process the request directly po, at the moment, the only way to proceed is to contact the seller and come to an agreement between both parties. Pasensya na po sa abala.",
+    "HELP CENTER LINK": "As much as I want to file another return/refund for you po. However, it is already beyond the return window. The last option we have right now po is for you to directly contact the seller to have an agreement."
+  },
+  {
+    "DESCRIPTION": "May I know po what option is provided by the app?"
+  },
+  {
+    "TITLE": "SELLER RECEIVED RETURNED PARCEL",
+    "DESCRIPTION": "Upon checking here po, the seller received the returned parcel on XXXXXXXX. Binibigyan po natin si seller ng 3 to 5 working days to review the parcel po."
+  },
+  {
+    "DESCRIPTION": "Upon checking here po, since the courier you selected po is non-integrated sa Shopee. As of now po, wala po kaming visibility kung kailan eksaktong na-deliver pabalik sa seller ang item. Binibigyan po natin si seller ng 3 to 5 working days to review the parcel po."
+  },
+  {
+    "TITLE": "REFUND PAID",
+    "DESCRIPTION": "your refund has been granteed on your favor last XXXXXX."
+  },
+  {
+    "DESCRIPTION": "Once the item is successfully returned to the seller, your refund will be credited back along with your voucher that you used on this order po."
+  },
+  {
+    "DESCRIPTION": "I kindly asked for your patience and understanding din po, rest assured once the order will successfully returned to the seller, voucher and refund will be process. "
+  },
+  {
+    "TITLE": "PAYMENT SLA",
+    "DESCRIPTION": "No worries po. Once the refund is approved, the refund amount will reflect on your account. ",
+    "HELP CENTER LINK": "Payment Method Used",
+    "__EMPTY_1": "When will the refund arrived?"
+  },
+  {
+    "DESCRIPTION": "Since you used XXXXXX as your payment method po, the XXXXXXX",
+    "HELP CENTER LINK": "Credit Card/Debit Card",
+    "__EMPTY_1": "refund will be credited to the card used within 5 to 45 business days, depending on the billing cycle of your card.  "
+  },
+  {
+    "DESCRIPTION": "Rest assured po na once validated na, the refund will be processed na po.",
+    "HELP CENTER LINK": "ShopeePay",
+    "__EMPTY_1": "refund will be credited to your ShopeePay account within 24 to 48 hours for regular refunds, and 4 to 7 business days for partial refunds."
+  },
+  {
+    "DESCRIPTION": "That's okay po, as long as yong debit card number na binigay niyo is associated sa bank account number po. You have nothing to worry dahil I assure you, you will get the refund po within the stated time frame.",
+    "HELP CENTER LINK": "Cash-on-delivery (COD)",
+    "__EMPTY_1": "You can then use the refund for future purchases or withdraw it after you have updated your bank account details."
+  },
+  {
+    "HELP CENTER LINK": "Other Payment Channels"
+  },
+  {
+    "__EMPTY_1": "Learn more about: https://help.shopee.ph/portal/4/article/81328"
+  },
+  {
+    "HELP CENTER LINK": "SeaBank",
+    "__EMPTY_1": "refund will be credited to your SeaBank account within 24 to 48 hours for regular refunds, and 4 to 7 business days for partial refunds."
+  },
+  {
+    "HELP CENTER LINK": "SPayLater",
+    "__EMPTY_1": "refund would be directly credited to your SPayLater wallet after processing. For full amount refunds, it will be reflected on your SPayLater wallet and the adjustment/s will be reflected on your future billings. "
+  },
+  {
+    "__EMPTY_1": "For manual refunds, processing may take 5 to 7 business days."
+  },
+  {
+    "TITLE": "REQUEST RR WITHIN/BEYOND SRW",
+    "DESCRIPTION": "Since the button is already grayed out on your end po. To extend my help, I'll be the one to file it manually on your behalf, okay lang po ba?"
+  },
+  {
+    "DESCRIPTION": "In that case po. You can request a return/refund po via app. You have until XXXXXX po to file a request in your end po. "
+  },
+  {
+    "DESCRIPTION": "Please stay on the line lang po while I file the request po. Can I hold you for 1-2 minutes po to process?"
+  },
+  {
+    "TITLE": "RTS SPIEL",
+    "DESCRIPTION": "Thank you for patiently waiting po, the order has already departed from the designated hub, we apologize this will no longer proceed with delivery po."
+  },
+  {
+    "DESCRIPTION": "Seeing here po the order was returned to the seller without delivery attempts, the courier might found out that the order is undeliverable or damage. "
+  },
+  {
+    "DESCRIPTION": "This is to ensure na ang mareceive niyo na order is in good condition."
+  },
+  {
+    "DESCRIPTION": "Since the parcel was returned to the seller due to the issue with the item, the best way forward would be to kindly place a new order to ensure you receive a product in perfect condition."
+  },
+  {
+    "DESCRIPTION": "I understand your disappointment po. No worries po mababalik po sa inyong voucher wallet within 24 to 48 hours po."
+  },
+  {
+    "TITLE": "JUDGING",
+    "DESCRIPTION": "Thank you for patiently waiting. Upon checking here you file a return/refund last XXXXXXX  and the status of your return/refund is judging. It means that our assigned team is currently investigating or validating the result."
+  },
+  {
+    "DESCRIPTION": "Rest assured that you will be provided naman an update sa app or directly po sa inyong email. Also investigation on each department may take may take longer than we expected po."
+  },
+  {
+    "DESCRIPTION": "Thank you po for you confirmation and cooperation ninyo, hindi ito magiging possible nang wala ang iyong kooperasyon. Thank you po talaga sa sa paglalaan ng iyong oras para dito."
+  },
+  {
+    "DESCRIPTION": "I already filed an expedited return/refund on this case. To set a proper expectation please check your \"order’s Return/Refund details\" sa may \"Discuss\" page po."
+  },
+  {
+    "DESCRIPTION": "Mayroon pa po ba kayong katanungan?"
+  }
+]

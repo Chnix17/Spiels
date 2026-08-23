@@ -1,0 +1,88 @@
+[
+  {
+    "__EMPTY": "LOCAL DELIVERY LEAD TIME",
+    "Courier Operational Days / Hours": "J & T Express",
+    "__EMPTY_6": "8:00 AM - 6:00 PM from Monday to Sunday"
+  },
+  {
+    "Courier Operational Days / Hours": "Flash Express",
+    "__EMPTY_6": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "ORIGIN",
+    "__EMPTY_1": "DESTINATION",
+    "Courier Operational Days / Hours": "SPX Express",
+    "__EMPTY_6": "8:00 AM - 7:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY_1": "METRO MANILA",
+    "__EMPTY_2": "LUZON",
+    "__EMPTY_3": "VISAYAS",
+    "__EMPTY_4": "MINDANAO",
+    "Courier Operational Days / Hours": "XDE Logistics",
+    "__EMPTY_6": "8:00 AM - 6:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "METRO MANILA",
+    "__EMPTY_1": "4-6 DAYS",
+    "__EMPTY_2": "4-8 DAYS",
+    "__EMPTY_3": "7-12 DAYS",
+    "__EMPTY_4": "7-12 DAYS",
+    "Courier Operational Days / Hours": "YTO Express",
+    "__EMPTY_6": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)"
+  },
+  {
+    "__EMPTY": "LUZON",
+    "__EMPTY_1": "4-8 DAYS",
+    "__EMPTY_2": "4-8 DAYS",
+    "__EMPTY_3": "7-12 DAYS",
+    "__EMPTY_4": "7-12 DAYS",
+    "Courier Operational Days / Hours": "WSI (Metro Manila)",
+    "__EMPTY_6": "8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "__EMPTY": "VISAYAS",
+    "__EMPTY_1": "7-12 DAYS",
+    "__EMPTY_2": "7-12 DAYS",
+    "__EMPTY_3": "7-12 DAYS",
+    "__EMPTY_4": "7-12 DAYS",
+    "Courier Operational Days / Hours": "WSI (Visayas)",
+    "__EMPTY_6": "7:00 AM - 9:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "MINDANAO",
+    "__EMPTY_1": "7-12 DAYS",
+    "__EMPTY_2": "7-12 DAYS",
+    "__EMPTY_3": "7-12 DAYS",
+    "__EMPTY_4": "7-12 DAYS",
+    "Courier Operational Days / Hours": "WSI (Mindanao)",
+    "__EMPTY_6": "8:00 AM - 5:00 PM from Monday to Saturday"
+  },
+  {
+    "__EMPTY": "COURIER DELIVERY LEAD TIME"
+  },
+  {
+    "__EMPTY": "ORIGIN",
+    "__EMPTY_1": "DESTINATION",
+    "__EMPTY_3": "LEAD TIME"
+  },
+  {
+    "__EMPTY": "SELLER",
+    "__EMPTY_1": "OVERSEAS SORTING CENTRE",
+    "__EMPTY_3": "2 - 4 days"
+  },
+  {
+    "__EMPTY": "OVERSEAS SORTING CENTRE",
+    "__EMPTY_1": "PH SORTING CENTER",
+    "__EMPTY_3": "3 - 4 days"
+  },
+  {
+    "__EMPTY": "PH SORTING CENTER",
+    "__EMPTY_1": "BUYER",
+    "__EMPTY_3": "4 - 10 days"
+  },
+  {
+    "__EMPTY": "TOTAL ESTIMATED TIME FROM SELLER (OVERSEAS) TO BUYEER",
+    "__EMPTY_3": "9 - 18 DAYS"
+  }
+]

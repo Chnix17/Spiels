@@ -1,0 +1,28 @@
+[
+  {
+    "SCENARIO": "Expedite Delivery Process",
+    "BACKGROUND": "If an order is delayed, stuck, or misrouted, Expedite Delivery Requests (EDRs) are forwarded to the 3PL to help locate the parcel and follow up its delivery to the buyer. A number of logistics SOPs require agents to file expedite delivery requests on behalf of the buyers. This article aims to guide agents on the step-by-step process.",
+    "SOLUTION": "L1 Logistics: There are 3 ways an agent can file an expedite delivery request:",
+    "LINK": "Ticket Creation Via FMS",
+    "KB/ARTICLE": 95402,
+    "PROCEDURE": "Admin/Hub > Choose Operation Support > Ticket Center hub",
+    "__EMPTY": " Note: If there is a duplicate ticket, the form will not let you create a new one and an error message will direct you to the existing ticket.",
+    "__EMPTY_1": "Make sure to fill in the 'Create Ticket' form and provide the following information:\n\nSPX Tracking Number\nTicket Category (Case Concern)\nAssignee (Concerned Hub PIC, refer to the SPX Directory) \nAdditional remarks (if there is)\nAttachments (if there is)",
+    "__EMPTY_2": "Make sure to leave an internal note containing the Ticket ID",
+    "REASON CODE": "Logistics / Delivery / Expedite delivery"
+  },
+  {
+    "REASON CODE": "Logistics / Delivery / Courier out for delivery > 24 hrs"
+  },
+  {
+    "REASON CODE": "Logistics / Rider behavior / SPX worst of worst rider behavior"
+  },
+  {
+    "__EMPTY": "If there is no existing ticket, Click 'Create Ticket' button.",
+    "REASON CODE": "Logistics / Delivery / Failed delivery attempt"
+  },
+  {
+    "__EMPTY_1": "SPX DIRECTORY",
+    "REASON CODE": "Order SN\nShipping ID\n3PL \nBuyer/Seller field\nEmail address"
+  }
+]

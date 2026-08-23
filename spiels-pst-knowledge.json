@@ -1,0 +1,61 @@
+[
+  {
+    "__EMPTY": "What is an Order Pickup?",
+    "__EMPTY_1": "The act of arranging a pickup within a limited time once an order is confirmed and is ready for shipping."
+  },
+  {
+    "__EMPTY": "True or False: Not all couriers send an SMS or call before delivering the parcel.",
+    "__EMPTY_1": "True "
+  },
+  {
+    "__EMPTY": "Where do we escalate cases for a reported SPX Express rider who collected wrong amount (the buyer has valid proof)?",
+    "__EMPTY_1": "PH - L1 CS Email Buyer Logistics Team (Case)"
+  },
+  {
+    "__EMPTY": "(Rescheduling Pick-Up Scenario) A buyer is unavailable during the scheduled pick-up date. What should you advise first?",
+    "__EMPTY_1": "Another pick-up attempt will be made within 2 days of the scheduled date."
+  },
+  {
+    "__EMPTY": "Below are valid proof that we gather when reporting a rider for alleged wrong amount collected, except ...",
+    "__EMPTY_1": "Photos of the actual item received."
+  },
+  {
+    "__EMPTY": "For Cash on Delivery orders being returned to the seller, the best advice is ...",
+    "__EMPTY_1": "Repurchase should they wish to continue with the order."
+  },
+  {
+    "__EMPTY": "Scenario: A user is making a delivery follow-up of their order as there has been no movement for more than 3 days. Upon pulling up the order to our system, you noticed that it was picked up by SPX Express and was handed over to Flash Express a few days ago. How do you create an expedite delivery request?",
+    "__EMPTY_1": "Fleet Management System is a tool that allows us to get a wider view of the order's record that is specific to which integrated courier?"
+  },
+  {
+    "__EMPTY": "YTO Express is available to the following areas except ...",
+    "__EMPTY_1": "South Luzon"
+  },
+  {
+    "__EMPTY": "(Changing Pick-Up Details Scenario) If a buyer insists on changing the pick-up address or date, what should you advise?",
+    "__EMPTY_1": "The buyer can change pick-up details once, which generates a new tracking number."
+  },
+  {
+    "__EMPTY": "This system is mainly used to search information of a user or their order; where data are stored and can be interpreted accordingly.",
+    "__EMPTY_1": "CS Info Search (BE)"
+  },
+  {
+    "__EMPTY": "Cognitive Empathy, sometimes called “perspective taking”, refers to our ability to identify and understand other people’s emotions.",
+    "__EMPTY_1": "Cognitive - Perspective - Identify - Emotions"
+  },
+  {
+    "__EMPTY": "For complaints about fake delivery attempts, while we raise a report againts the rider (if proven valid) of their delinquency, we also check if it can still be redelivered. Where do we check the remaining delivery attempt/s via the FMS?",
+    "__EMPTY_1": "Delivery Info tab"
+  },
+  {
+    "__EMPTY": "For orders to be delivered via SPX, if the user requested an order cancellation and we found out that the parcel is already at the last mile hub but with no delivery attempt yet, what do we do?",
+    "__EMPTY_1": "What should be the CS Inhouse Tool's reason code to be used for complaints about the rider delivering way past the delivery hours (example: 10:00 PM)?"
+  },
+  {
+    "__EMPTY": "What should be the CS Inhouse Tool's reason code to be used for complaints about the rider delivering way past the delivery hours (example: 10:00 PM)?",
+    "__EMPTY_1": "Logistics | Rider behavior | Rider / staff unpleasant demeanor"
+  },
+  {
+    "__EMPTY": "What should be the CS Inhouse Tool's reason code to be used for any contacts related to the \"Delivery\" phase of an order but does not fall under any of the existing reason codes?"
+  }
+]

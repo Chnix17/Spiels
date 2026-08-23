@@ -1,0 +1,99 @@
+[
+  {
+    "Before EDD with no movement for 3-7 days": "Before EDD with no movement for 8 days or more",
+    "Day of EDD but not yet out for delivery": "After EDD not yet at LM hub but buyer is willing to wait"
+  },
+  {
+    "Before EDD with no movement for 3-7 days": "Before EDD at LM hub with valid reason",
+    "Day of EDD but not yet out for delivery": "After EDD with no movement for 5 days or more"
+  },
+  {
+    "Before EDD with no movement for 3-7 days": "Before EDD ≥24 hours in LM hub",
+    "Day of EDD but not yet out for delivery": "Out for delivery beyond 8PM"
+  },
+  {
+    "Before EDD with no movement for 3-7 days": "1 day before EDD but not yet in LM hub",
+    "Day of EDD but not yet out for delivery": "Misrouted order status updates"
+  },
+  {
+    "Before EDD with no movement for 3-7 days": "EXPEDITE DELIVERY"
+  },
+  {
+    "Before EDD with no movement for 3-7 days": "CASE ID",
+    "__EMPTY": "Order SN",
+    "Day of EDD but not yet out for delivery": "SPX TRACKING",
+    "__EMPTY_1": "HUB",
+    "__EMPTY_2": "TICKET NUMBER",
+    "__EMPTY_3": "REASON",
+    "__EMPTY_4": "REMARKS"
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  },
+  {
+    "__EMPTY_4": "Order SN: \nExpedite Delivery Reason: "
+  }
+]

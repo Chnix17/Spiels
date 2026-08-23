@@ -1,0 +1,284 @@
+[
+  {
+    "GENERAL SHORTCUT": "/ack",
+    "TITLE": "ACKNOWLEDGE",
+    "__EMPTY": "Hello po. 😊"
+  },
+  {
+    "GENERAL SHORTCUT": "/orderid",
+    "TITLE": "ASK ORDER ID"
+  },
+  {
+    "GENERAL SHORTCUT": "/tyorderid",
+    "TITLE": "THANKS ORDER ID",
+    "__EMPTY": "https://cs.shopee.ph/portal/inhouse/kb-client/article/13165?keyword=13165&from=4"
+  },
+  {
+    "GENERAL SHORTCUT": "/hold",
+    "TITLE": "HOLD"
+  },
+  {
+    "GENERAL SHORTCUT": "/tyhold",
+    "TITLE": "THANKS HOLD"
+  },
+  {
+    "GENERAL SHORTCUT": "/tyholdex",
+    "TITLE": "THANKS HOLD EXTEND"
+  },
+  {
+    "GENERAL SHORTCUT": "/sbd",
+    "TITLE": "SHIP BY DATE"
+  },
+  {
+    "GENERAL SHORTCUT": "/beforeedd",
+    "TITLE": "BEFORE EDD",
+    "__EMPTY": "Courier Operational Days / Hours"
+  },
+  {
+    "GENERAL SHORTCUT": "/dayofedd",
+    "TITLE": "DAY OF EDD"
+  },
+  {
+    "GENERAL SHORTCUT": "/after | /prioexpe",
+    "TITLE": "AFTER EDD"
+  },
+  {
+    "GENERAL SHORTCUT": "/voucher",
+    "TITLE": "GDD VOUCHER",
+    "__EMPTY": "J & T Express",
+    "__EMPTY_1": "8:00 AM - 6:00 PM from Monday to Sunday",
+    "__EMPTY_2": "J & T Express. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Sunday."
+  },
+  {
+    "GENERAL SHORTCUT": "/exped",
+    "TITLE": "EXPEDITE DELIVERY",
+    "__EMPTY": "Flash Express",
+    "__EMPTY_1": "8:00 AM - 8:00 PM from Monday to Sunday",
+    "__EMPTY_2": "Flash Express. Their delivery schedule is 8:00 AM - 8:00 PM from Monday to Sunday."
+  },
+  {
+    "GENERAL SHORTCUT": "/doneexpe",
+    "TITLE": "DONE EXPEDITE",
+    "__EMPTY": "SPX Express",
+    "__EMPTY_1": "8:00 AM - 7:00 PM from Monday to Saturday",
+    "__EMPTY_2": "SPX Express. Their delivery schedule is 8:00 AM - 7:00 PM from Monday to Saturday"
+  },
+  {
+    "GENERAL SHORTCUT": "/update",
+    "TITLE": "EXPECT UPDATE",
+    "__EMPTY": "XDE Logistics",
+    "__EMPTY_1": "8:00 AM - 6:00 PM from Monday to Saturday",
+    "__EMPTY_2": "XDE Logistics. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Saturday."
+  },
+  {
+    "GENERAL SHORTCUT": "/email",
+    "TITLE": "ASK FOR EMAIL",
+    "__EMPTY": "2GO",
+    "__EMPTY_1": "8:00 AM - 6:00 PM from Monday to Saturday",
+    "__EMPTY_2": "2GO. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Saturday."
+  },
+  {
+    "GENERAL SHORTCUT": "/emailcon",
+    "TITLE": "CONFIRM EMAIL",
+    "__EMPTY": "YTO Express",
+    "__EMPTY_1": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)",
+    "__EMPTY_2": "YTO Express. Their delivery schedule is 9:00 AM - 6:00 PM from Monday to Saturday (including holidays)."
+  },
+  {
+    "GENERAL SHORTCUT": "/tyemail",
+    "TITLE": "THANKS EMAIL",
+    "__EMPTY": "WSI (Metro Manila)",
+    "__EMPTY_1": "8:00 AM - 8:00 PM from Monday to Sunday",
+    "__EMPTY_2": "WSI (Metro Manila). Their delivery schedule is 8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "GENERAL SHORTCUT": "/preend",
+    "TITLE": "PRE END",
+    "__EMPTY": "WSI (Visayas)",
+    "__EMPTY_1": "7:00 AM - 9:00 PM from Monday to Saturday",
+    "__EMPTY_2": "WSI (Visayas). Their delivery schedule is 7:00 AM - 9:00 PM from Monday to Saturday."
+  },
+  {
+    "GENERAL SHORTCUT": "/othercon",
+    "TITLE": "OTHER CONCERN",
+    "__EMPTY": "WSI (Mindanao)",
+    "__EMPTY_1": "8:00 AM - 5:00 PM from Monday to Saturday",
+    "__EMPTY_2": "WSI (Mindanao). Their delivery schedule is 8:00 AM - 5:00 PM from Monday to Saturday."
+  },
+  {
+    "GENERAL SHORTCUT": "/outfordel",
+    "TITLE": "OUT FOR DELIVERY",
+    "DESCRIPTION": "Upon checking po your order is WITHINBEYOND the estimated delivery date,  XXXXXXXX. Good thing, it is now out for delivery po via XXXXXXXX."
+  },
+  {
+    "GENERAL SHORTCUT": "/riderinfo",
+    "TITLE": "RIDER INFORMATION"
+  },
+  {
+    "GENERAL SHORTCUT": "/idle",
+    "TITLE": "IDLE",
+    "DESCRIPTION": "Hello po. Wala na po akong natatanggap na response from you po. Would you like to us to continue po?"
+  },
+  {
+    "GENERAL SHORTCUT": "/followupex",
+    "TITLE": "FOLLOW UP EXPEDITE",
+    "DESCRIPTION": "No worries po, I will go ahead and send a follow up po sa courier tungkol sa order ninyo."
+  },
+  {
+    "GENERAL SHORTCUT": "/holdtoexpe",
+    "TITLE": "HOLD TO EXPEDITE",
+    "DESCRIPTION": "May ask another 1-2 minutes so that I can file a expedite delivery request of your order po?"
+  },
+  {
+    "GENERAL SHORTCUT": "/reference",
+    "TITLE": "REFERENCE NUMBER",
+    "DESCRIPTION": "Kindly use this reference number for any future follow-up regarding this case."
+  },
+  {
+    "GENERAL SHORTCUT": "/onceagain",
+    "TITLE": "PREEND2",
+    "DESCRIPTION": "Once again, thank you for patiently waiting. Is there anything I can help you with?"
+  },
+  {
+    "GENERAL SHORTCUT": "/escal",
+    "TITLE": "ESCALATED",
+    "DESCRIPTION": "I’ve already escalated this to our team po. "
+  },
+  {
+    "GENERAL SHORTCUT": "/datapriv",
+    "TITLE": "DATA PRIVACY",
+    "DESCRIPTION": "Please be reminded po, it's possible that the rider who is assigned to deliver your order could change. It's important to note that our riders might be occupied with driving or fulfilling other orders, which may make it difficult for them to answer your message or phone call.\n \nAnd also it's essential to adhere to the regulations outlined in the Data Privacy Act of 2012 and refrain from any misuse of this information po."
+  },
+  {
+    "GENERAL SHORTCUT": "/restass",
+    "TITLE": "REST ASSURED",
+    "DESCRIPTION": "Rest assured, our assigned team is doing their best to handle and resolve your concern as soon as possible."
+  },
+  {
+    "GENERAL SHORTCUT": "/",
+    "TITLE": "WITHIN EDD",
+    "DESCRIPTION": "Thank you for patiently waiting po. Upon checking here, as of XXXXXX, your XXXXXXXXXXXX. Good thing it is still within the estimated delivery date which is XXXXXXXX. No worries po since pasok pa naman ito sa time frame may possiblity na mas maaga pa sa given estimated date ang pag deliver."
+  },
+  {
+    "GENERAL SHORTCUT": "/lastmile",
+    "TITLE": "LAST MILE HUB",
+    "DESCRIPTION": "Thank you for patiently waiting po. Upon checking here, as of XXXXXX, your parcel has arrived at the XXXXXXXXXXXX. Good thing it is still within the estimated delivery date which is XXXXXXXX. No worries po since pasok pa naman ito sa time frame may possiblity na mas maaga pa sa given estimated date ang pag deliver."
+  },
+  {
+    "TITLE": "SURVEY",
+    "DESCRIPTION": "After this chat ends po, there will be a survey as to how assisted you today. Thank you po. "
+  },
+  {
+    "TITLE": "PICK UP ORDER",
+    "DESCRIPTION": "I understand po. Normally, we don’t suggest picking up the order directly from the hub. Pero if mas convenient po sa inyo, pwede naman po ito once ma-confirm na nandoon na ang item."
+  },
+  {
+    "GENERAL SHORTCUT": "/redeliver",
+    "TITLE": "REDELIVERY ",
+    "DESCRIPTION": "Rest assured po, may redelivery attempt pa po sa order ninyo within 1 to 2 days."
+  },
+  {
+    "GENERAL SHORTCUT": "/rrprocess",
+    "TITLE": "RR PROCESSING",
+    "DESCRIPTION": "Thank you for patiently waiting. Upon checking, I can see that you requested a return and refund last XXXXXXXX. The status of your request is currently marked as Processing. It is now currently under investigation."
+  },
+  {
+    "GENERAL SHORTCUT": "/credit",
+    "TITLE": "RR CREDIT",
+    "DESCRIPTION": "The refund will be credited to the card used within 5 to 45 business days, depending on the billing cycle of your card.  "
+  },
+  {
+    "TITLE": "SLA",
+    "DESCRIPTION": "Please anticipate for an update po within 24 to 48 hours via Shopee app or email."
+  },
+  {
+    "TITLE": "ORDER DELIVERED",
+    "DESCRIPTION": "Thank you for patiently waiting po. Upon checking here as of 08-18-2025, your parcel has been delivered. "
+  },
+  {
+    "TITLE": "FILE RR",
+    "DESCRIPTION": "Since the button is already grayed out on your end po. To extend my help, I'll be the one to file it manually on your behalf, okay lang po ba?"
+  },
+  {
+    "DESCRIPTION": "In that case po. You can request a return/refund po via app. You have until XXXXXX po to file a request in your end po. "
+  },
+  {
+    "DESCRIPTION": "Please stay on the line lang po while I file the request po. Can I hold you for 1-2 minutes po to process?"
+  },
+  {
+    "TITLE": "RTS",
+    "DESCRIPTION": "Thank you for patiently waiting po, the order has already departed from the designated hub, we apologize this will no longer proceed with delivery po."
+  },
+  {
+    "DESCRIPTION": "Seeing here po the order was returned to the seller without delivery attempts, the courier might found out that the order is undeliverable or damage. "
+  },
+  {
+    "DESCRIPTION": "This is to ensure na ang mareceive niyo na order is in good condition."
+  },
+  {
+    "DESCRIPTION": "Since the parcel was returned to the seller due to the issue with the item, the best way forward would be to kindly place a new order to ensure you receive a product in perfect condition."
+  },
+  {
+    "TITLE": "REORDER",
+    "DESCRIPTION": "I understand your disappointment po. No worries po mababalik po sa inyong voucher wallet within 24 to 48 hours po."
+  },
+  {
+    "TITLE": "AUTOCANCEL 2",
+    "DESCRIPTION": "Upon checking here po, if yung order ninyo ay hindi pa ma pick up by the Ship by date, XXXXXXXX, it will automatically be cancelled by the system na po. "
+  },
+  {
+    "TITLE": "ESCALATE",
+    "DESCRIPTION": "I will escalate this po to our assigned team to better assist you po regarding this concern. "
+  },
+  {
+    "TITLE": "UPDATE",
+    "DESCRIPTION": "Kindly anticipate nalang po sa update po within 24 to 48 hours via email or Shopee app. "
+  },
+  {
+    "TITLE": "RR FOLLOW UP",
+    "DESCRIPTION": "Let me help you follow up your return/refund investigation po by coordinating this with our assigned team. We’ll make sure na makakatanggap po kayo ng update from them within 48 hours."
+  },
+  {
+    "TITLE": "DISCUSS PAGE",
+    "DESCRIPTION": "In the meantime, please continue monitoring the ‘Discuss’ page in the Return/Refund details of your order para makita po natin kaagad ang response nila. Thank you for your patience and understanding po."
+  },
+  {
+    "TITLE": "BEYOND DELIVERY TIME",
+    "DESCRIPTION": "I understand po, since out for delivery possible po na nag deliver pa rin si rider. May mga rider po kasing nag o-overtime para abot ang delivery quota nito po. "
+  },
+  {
+    "DESCRIPTION": "I will put a note po sa order ninyo para ma basa ito ni rider. "
+  },
+  {
+    "DESCRIPTION": "Ang note po natin ay \"Please deliver my parcel today, please answer my calls and message or call me instead. Thank you.\""
+  },
+  {
+    "DESCRIPTION": "In addition po, I already put the note sa order ninyo po para mabasa ito ni rider sa app niya. "
+  },
+  {
+    "TITLE": "CONTACT SI RIDER",
+    "DESCRIPTION": "May I ask if na contact na po ba ninyo si rider regarding this po?"
+  },
+  {
+    "DESCRIPTION": "As much as I want to file another return/refund for you po. However, it is already beyond the return window. The last option we have right now po is for you to directly contact the seller."
+  },
+  {
+    "__EMPTY": "Hi Team, \n\n \n\nFor your assistance. CS Expanded Leniency \n\nOrder SN:\n\nBuyer User ID:\n\nRefund ID:\n\nRefund Amount: \n\nProduct ID (for specific item)",
+    "__EMPTY_1": "Hi team, we have received an update from our inHouse eKB PIC about parcels manually tagged as RTS."
+  },
+  {
+    "__EMPTY_1": "Please use this spiel moving forward: (Feel free to translate this to taglish! ) Everyone"
+  },
+  {
+    "__EMPTY_1": "Regarding order SN XXXXX, we understand the urgency as it’s already past the estimated delivery date. Based on our review, the parcel reached XXXXX, but exceeded the courier’s delivery window, which led to its return to the seller. We sincerely apologize for any inconvenience this may have caused."
+  },
+  {
+    "__EMPTY_1": "We value your experience, and this case highlights the need for improvements in our delivery process. Rest assured, we're committed to refining our services to prevent similar issues moving forward."
+  },
+  {
+    "__EMPTY_1": "[Exclude if COD] Since the order was paid via XXX, a refund will be initiated once the item is officially marked as returned to the seller."
+  },
+  {
+    "__EMPTY_1": "from our QA, Kath"
+  }
+]

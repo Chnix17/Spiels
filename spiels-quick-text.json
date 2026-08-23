@@ -1,0 +1,420 @@
+[
+  {
+    "SHORTCUT": "/intro",
+    "TITLE": "INTRO",
+    "__EMPTY_1": "Good day po. I'm Erone James from Shopee Philippines. Let me assist you po."
+  },
+  {
+    "SHORTCUT": "/ack",
+    "TITLE": "ACKNOWLEDGE",
+    "__EMPTY_1": "Courier Operational Days / Hours"
+  },
+  {
+    "SHORTCUT": "/orderid",
+    "TITLE": "ASK ORDER ID"
+  },
+  {
+    "SHORTCUT": "/tyorderid",
+    "TITLE": "THANKS ORDER ID"
+  },
+  {
+    "SHORTCUT": "/hold",
+    "TITLE": "HOLD",
+    "__EMPTY_1": "J & T Express",
+    "__EMPTY_2": "8:00 AM - 6:00 PM from Monday to Sunday",
+    "__EMPTY_3": "J & T Express. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Sunday."
+  },
+  {
+    "SHORTCUT": "/tyhold",
+    "TITLE": "THANKS HOLD",
+    "__EMPTY_1": "Flash Express",
+    "__EMPTY_2": "8:00 AM - 8:00 PM from Monday to Sunday",
+    "__EMPTY_3": "Flash Express. Their delivery schedule is 8:00 AM - 8:00 PM from Monday to Sunday."
+  },
+  {
+    "SHORTCUT": "/tyholdex",
+    "TITLE": "THANKS HOLD EXTEND",
+    "__EMPTY_1": "SPX Express",
+    "__EMPTY_2": "8:00 AM - 7:00 PM from Monday to Saturday",
+    "__EMPTY_3": "SPX Express. Their delivery schedule is 8:00 AM - 7:00 PM from Monday to Saturday"
+  },
+  {
+    "SHORTCUT": "/email",
+    "TITLE": "ASK FOR EMAIL",
+    "__EMPTY_1": "XDE Logistics",
+    "__EMPTY_2": "8:00 AM - 6:00 PM from Monday to Saturday",
+    "__EMPTY_3": "XDE Logistics. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Saturday."
+  },
+  {
+    "SHORTCUT": "/emailcon",
+    "TITLE": "CONFIRM EMAIL",
+    "__EMPTY_1": "2GO",
+    "__EMPTY_2": "8:00 AM - 6:00 PM from Monday to Saturday",
+    "__EMPTY_3": "2GO. Their delivery schedule is 8:00 AM - 6:00 PM from Monday to Saturday."
+  },
+  {
+    "SHORTCUT": "/tyemail",
+    "TITLE": "THANKS EMAIL",
+    "__EMPTY_1": "YTO Express",
+    "__EMPTY_2": "9:00 AM - 6:00 PM from Monday to Saturday (including holidays)",
+    "__EMPTY_3": "YTO Express. Their delivery schedule is 9:00 AM - 6:00 PM from Monday to Saturday (including holidays)."
+  },
+  {
+    "SHORTCUT": "/preend",
+    "TITLE": "PRE END",
+    "__EMPTY_1": "WSI (Metro Manila)",
+    "__EMPTY_2": "8:00 AM - 8:00 PM from Monday to Sunday",
+    "__EMPTY_3": "WSI (Metro Manila). Their delivery schedule is 8:00 AM - 8:00 PM from Monday to Sunday"
+  },
+  {
+    "SHORTCUT": "/onceagain",
+    "TITLE": "PREEND2",
+    "__EMPTY_1": "WSI (Visayas)",
+    "__EMPTY_2": "7:00 AM - 9:00 PM from Monday to Saturday",
+    "__EMPTY_3": "WSI (Visayas). Their delivery schedule is 7:00 AM - 9:00 PM from Monday to Saturday."
+  },
+  {
+    "SHORTCUT": "/othercon",
+    "TITLE": "OTHER CONCERN",
+    "__EMPTY_1": "WSI (Mindanao)",
+    "__EMPTY_2": "8:00 AM - 5:00 PM from Monday to Saturday",
+    "__EMPTY_3": "WSI (Mindanao). Their delivery schedule is 8:00 AM - 5:00 PM from Monday to Saturday."
+  },
+  {
+    "SHORTCUT": "/idle",
+    "TITLE": "IDLE",
+    "__EMPTY_1": "Hello po. Wala na po akong natatanggap na response from you po. Would you like to us to continue po?"
+  },
+  {
+    "TITLE": "EXPERIENCE",
+    "__EMPTY_1": "We apologize po for the experience ninyo ngayon po."
+  },
+  {
+    "__EMPTY_1": "Thank you for waiting po. I still need another 1-2 minutes to check the details thoroughly po."
+  },
+  {
+    "SHORTCUT": "/sbd",
+    "TITLE": "DELIVERY FOLLOWUP",
+    "__EMPTY": "SHIP BY DATE",
+    "__EMPTY_1": "I'm happy to inform you na confirmed na po sa system namin ang order nila. Binibigyan po natin si seller ng hanggang [SBDXXXXXXXXX] para maihanda and mapadala ang order niyo. The app has also sent a notification kay seller para maremind sila na may order sila na kailangan i-ship."
+  },
+  {
+    "SHORTCUT": "/beforeedd",
+    "__EMPTY": "BEFORE EDD",
+    "__EMPTY_1": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, your order has already XXXXXXXXXXXX. It’s currently in transit and still within the estimated delivery date, which is EDDDATE."
+  },
+  {
+    "SHORTCUT": "/dayofedd",
+    "__EMPTY": "DAY OF EDD",
+    "__EMPTY_1": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, your order has already XXXXXXXXXXXX and it's on the day of estimated delivery date. "
+  },
+  {
+    "SHORTCUT": "/after | /prioexpe",
+    "__EMPTY": "AFTER EDD",
+    "__EMPTY_1": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, your order is already beyond the estimated delivery date which is XXXXXXXXX. "
+  },
+  {
+    "SHORTCUT": "/outfordel",
+    "__EMPTY": "OFD WITHIN EDD",
+    "__EMPTY_1": "Upon checking po your order is within the estimated delivery date,  XXXXXXXX. Good thing, it is now out for delivery po via XXXXXXXX."
+  },
+  {
+    "__EMPTY": "OFD BEYONDEDD",
+    "__EMPTY_1": "Upon checking po your order is already beyond the estimated delivery date,  XXXXXXXX. Good thing, it is now out for delivery po via XXXXXXXX."
+  },
+  {
+    "__EMPTY": "PICK UP ORDER",
+    "__EMPTY_1": "I understand po. Normally, we don’t recommend picking up the order directly from the hub. Pero kung mas convenient po sa inyo, you may do so once we’ve confirmed na nasa hub na talaga ang item. Just make sure to coordinate properly with the courier or hub staff to avoid any issues."
+  },
+  {
+    "__EMPTY": "BEYOND DELIVERY TIME",
+    "__EMPTY_1": "I understand po, since out for delivery possible po na nag deliver pa rin si rider. May mga rider po kasing nag o-overtime para abot ang delivery quota nito po. "
+  },
+  {
+    "__EMPTY_1": "I will put a note po sa order ninyo para ma basa ito ni rider. "
+  },
+  {
+    "__EMPTY_1": "Ang note po natin ay \"Please deliver my parcel today, please answer my calls and message or call me instead. Thank you.\""
+  },
+  {
+    "__EMPTY_1": "In addition po, I already put the note sa order ninyo po para mabasa ito ni rider sa app niya. "
+  },
+  {
+    "__EMPTY": "CONTACT SI RIDER",
+    "__EMPTY_1": "May I ask if na contact na po ba ninyo si rider regarding this po?"
+  },
+  {
+    "__EMPTY_1": "You may contact the rider using this phone number: XXXXXXXXXX.",
+    "__EMPTY_3": "For your convenience, you may also request the rider’s contact information from Pixie, Shopee’s virtual assistant, by following these steps:\nGo to Me tab, then under My Purchases, tap To Receive\nSelect “Track Order” under the order you want to check\nTap the Customer Service icon (🎧) to chat with Pixie\nType in or select “How do I contact the assigned rider/courier of my parcel?”\nPixie will display the driver’s contact number."
+  },
+  {
+    "__EMPTY": "AUTO CANCEL 2",
+    "__EMPTY_1": "Upon checking here po, if yung order ninyo ay hindi pa ma pick up by the Ship by date, XXXXXXXX, it will automatically be cancelled by the system na po. "
+  },
+  {
+    "__EMPTY": "EXTENDED EDD",
+    "__EMPTY_1": "Thank you po for patiently waiting. Upon checking our system, as of DATENOW, there is an extended delivery date which is XXXXXXXX. Due to an unexpected backlogs based on the capacity and volume of assigned orders. Good thing, we have successfully submitted a request to expedite your order."
+  },
+  {
+    "__EMPTY": "DELIVERED BUT NOT YET RECEIVED",
+    "__EMPTY_1": "Upon checking, your order was marked as delivered on XXXXXXX, via XXXXXX, which is within the estimated delivery date of XXXXX."
+  },
+  {
+    "__EMPTY": "DELIVERED BUT NOT YET RECEIVED",
+    "__EMPTY_1": "Upon checking, your order was marked as delivered on XXXXXXX, via XXXXXX, which is beyond the estimated delivery date of XXXXX."
+  },
+  {
+    "__EMPTY_1": "To assist you further, we would like to verify the delivery details with you."
+  },
+  {
+    "__EMPTY_1": "Have you tried reaching out to the rider to confirm the delivery?"
+  },
+  {
+    "__EMPTY_1": "Are you still willing to receive the item?"
+  },
+  {
+    "__EMPTY_1": "Can you confirm if someone else may have received the order on your behalf?"
+  },
+  {
+    "__EMPTY_1": "Are you able to view the e-Proof of Delivery or any confirmation of successful delivery in your Shopee app?"
+  },
+  {
+    "__EMPTY_1": "Can you confirm that the delivery address matches the location where you expected the parcel to be delivered?"
+  },
+  {
+    "__EMPTY": "COD",
+    "__EMPTY_1": "I understand that you’ve been expecting to receive your order. Upon checking, the courier attempted to deliver your order on  XXXXXX, but was unsuccessful due to XXXXXXX."
+  },
+  {
+    "__EMPTY_1": "If you are still interested in the item, we highly recommend repurchasing it."
+  },
+  {
+    "SHORTCUT": "/holdtoexpe",
+    "TITLE": "EXPEDITE DELIVERY",
+    "__EMPTY": "HOLD TO EXPEDITE",
+    "__EMPTY_1": "May ask another 1-2 minutes so that I can file a expedite delivery request of your order po?"
+  },
+  {
+    "SHORTCUT": "/followupex",
+    "__EMPTY": "FOLLOW UP EXPEDITE",
+    "__EMPTY_1": "No worries po, I will go ahead and send a follow up po sa courier tungkol sa order ninyo."
+  },
+  {
+    "SHORTCUT": "/exped",
+    "__EMPTY": "EXPEDITE DELIVERY",
+    "__EMPTY_1": "Gusto niyo po bang ipa-expedite ang order para mas mapabilis ang delivery?"
+  },
+  {
+    "__EMPTY": "EXPEDITE AFTER EDD",
+    "__EMPTY_1": "No worries, you’re in the right hands—I’ll expedite your parcel to ensure it gets prioritized for delivery. 😊"
+  },
+  {
+    "SHORTCUT": "/update",
+    "__EMPTY": "EXPECT UPDATE SPX",
+    "__EMPTY_1": "Please expect an update within 24 to 48 hours via email or Shopee app po. 😊"
+  },
+  {
+    "__EMPTY": "EXPECT UPDATE 3PL",
+    "__EMPTY_1": "Please expect an update within 3 to 5 calendar days via email or Shopee app po. 😊"
+  },
+  {
+    "SHORTCUT": "/doneexpe",
+    "__EMPTY": "DONE EXPEDITE",
+    "__EMPTY_1": "Thank you for patiently waiting po. I’ve successfully requested to expedite your parcel, and it is now prioritized for delivery po."
+  },
+  {
+    "SHORTCUT": "/email",
+    "__EMPTY": "ASK FOR EMAIL",
+    "__EMPTY_1": "Pwede ko po bang makuha ang inyong active email address para maipadala po namin ang mga updates tungkol sa concern ninyo?"
+  },
+  {
+    "SHORTCUT": "/emailcon",
+    "__EMPTY": "CONFIRM EMAIL",
+    "__EMPTY_1": "Confirm ko lang po if ito pa rin yung active email address mo po, XXXXXXXEMAILXX? Gagamitin po namin ito para maipadala sa inyo ang mga importanteng updates at follow-up tungkol sa inyong concern."
+  },
+  {
+    "SHORTCUT": "/tyemail",
+    "__EMPTY": "THANKS EMAIL",
+    "__EMPTY_1": "Thank you po for confirming. Please expect an update within 24 to 48 hours via Shopee app or email. 😊"
+  },
+  {
+    "SHORTCUT": "I am sorry to hear that your parcel is no longer available for redelivery. Since the parcel will be returned to the seller, our partner courier can no longer redeliver it. ",
+    "__EMPTY": "REDELIVERY ",
+    "__EMPTY_1": "Rest assured po, may redelivery attempt pa po sa order ninyo within 1 to 2 days."
+  },
+  {
+    "__EMPTY": "ORDER DELIVERED",
+    "__EMPTY_1": "Thank you for patiently waiting po. Upon checking here as of XXXXX, your parcel has been delivered. "
+  },
+  {
+    "SHORTCUT": "/reference",
+    "TITLE": "OTHERS",
+    "__EMPTY": "REFERENCE NUMBER",
+    "__EMPTY_1": "Kindly use this reference number, XXXXXXXXXXXXXX for any future follow-up regarding this case."
+  },
+  {
+    "SHORTCUT": "/escal",
+    "__EMPTY": "ESCALATED",
+    "__EMPTY_1": "I will escalate this po to our assigned team to better assist you po regarding this concern. "
+  },
+  {
+    "SHORTCUT": "/datapriv",
+    "__EMPTY": "DATA PRIVACY",
+    "__EMPTY_1": "Please be reminded po, it's possible that the rider who is assigned to deliver your order could change. "
+  },
+  {
+    "__EMPTY_1": "It's important to note that"
+  },
+  {
+    "__EMPTY_1": "And also it's essential to adhere to the regulations outlined in the Data Privacy Act of 2012 and refrain from any misuse of this information po."
+  },
+  {
+    "__EMPTY_1": "For your convenience, you may also request the rider’s contact information from Pixie, Shopee’s virtual assistant, by following these steps:\nGo to Me tab, then under My Purchases, tap To Receive\nSelect “Track Order” under the order you want to check\nTap the Customer Service icon (🎧) to chat with Pixie\nType in or select “How do I contact the assigned rider/courier of my parcel?”\nPixie will display the driver’s contact number."
+  },
+  {
+    "SHORTCUT": "/restass",
+    "__EMPTY": "REST ASSURED",
+    "__EMPTY_1": "Rest assured, our assigned team is doing their best to handle and resolve your concern as soon as possible."
+  },
+  {
+    "__EMPTY": "SURVEY",
+    "__EMPTY_1": "After this chat ends po, there will be a survey as to how assisted you today. Thank you po. "
+  },
+  {
+    "__EMPTY": "SLA",
+    "__EMPTY_1": "Please anticipate for an update po within 24 to 48 hours via Shopee app or email."
+  },
+  {
+    "__EMPTY_1": "How do you want me to proceed with the rider po?"
+  },
+  {
+    "TITLE": "RETURN/REFUND",
+    "__EMPTY": "FILE RR",
+    "__EMPTY_1": "Since the button is already grayed out on your end po. To extend my help, I'll be the one to file it manually on your behalf, okay lang po ba?"
+  },
+  {
+    "__EMPTY_1": "In that case po. You can request a return/refund po via app. You have until XXXXXX po to file a request in your end po. "
+  },
+  {
+    "__EMPTY_1": "Please stay on the line lang po while I file the request po. Can I hold you for 1-2 minutes po to process?"
+  },
+  {
+    "__EMPTY": "RTS",
+    "__EMPTY_1": "Thank you for patiently waiting po, the order has already departed from the designated hub, we apologize this will no longer proceed with delivery po."
+  },
+  {
+    "__EMPTY_1": "Seeing here po the order was returned to the seller without delivery attempts, the courier might found out that the order is undeliverable or damage. "
+  },
+  {
+    "__EMPTY_1": "This is to ensure na ang mareceive niyo na order is in good condition."
+  },
+  {
+    "__EMPTY_1": "Since the parcel was returned to the seller due to the issue with the item, the best way forward would be to kindly place a new order to ensure you receive a product in perfect condition."
+  },
+  {
+    "__EMPTY_1": "I understand your disappointment po. No worries po mababalik po sa inyong voucher wallet within 24 to 48 hours po."
+  },
+  {
+    "__EMPTY": "RR FOLLOW UP",
+    "__EMPTY_1": "Let me help you follow up your return/refund investigation po by coordinating this with our assigned team. We’ll make sure na makakatanggap po kayo ng update from them within 48 hours."
+  },
+  {
+    "__EMPTY": "DISCUSS PAGE",
+    "__EMPTY_1": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is currently XXXXXXX, which means"
+  },
+  {
+    "__EMPTY": "RR PROCESSING",
+    "__EMPTY_1": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is currently XXXXXXX, which means you may return the item to the seller’s address within five days from the date the request was approved."
+  },
+  {
+    "__EMPTY_1": "Thank you for patiently waiting, po. Upon checking our system, we can confirm that you filed a Request for Return/Refund on XXXXXX. The status of your request is currently XXXXXXX, which means you may return the item to the seller’s address within five days from the date the request was approved."
+  },
+  {
+    "__EMPTY": "BEYOND SRW ",
+    "__EMPTY_1": "As much as I want to file another return/refund for you po. However, it is already beyond the return window. The last option we have right now po is for you to directly contact the seller to have an agreement."
+  },
+  {
+    "__EMPTY": "HOW TO REQUEST RR",
+    "__EMPTY_1": "Please refer to this link po on how to request a return/refund: https://help.shopee.ph/portal/4/article/81231"
+  },
+  {
+    "__EMPTY": "JUDGING",
+    "__EMPTY_1": "Thank you for patiently waiting. Upon checking here you file a return/refund last XXXXXXX  and the status of your return/refund is judging. It means that our assigned team is currently investigating or validating the result."
+  },
+  {
+    "__EMPTY_1": "Rest assured that you will be provided naman an update sa app or directly po sa inyong email. Also investigation on each department may take may take longer than we expected po."
+  },
+  {
+    "__EMPTY_1": "Thank you po for you confirmation and cooperation ninyo, hindi ito magiging possible nang wala ang iyong kooperasyon. Thank you po talaga sa sa paglalaan ng iyong oras para dito."
+  },
+  {
+    "__EMPTY_1": "I already filed an expedited return/refund on this case. To set a proper expectation please check your \"order’s Return/Refund details\" sa may \"Discuss\" page po."
+  },
+  {
+    "__EMPTY_1": "As much as I want to process this one for you but we are following certain processing time po."
+  },
+  {
+    "__EMPTY": "DEESCALATE",
+    "__EMPTY_1": "I understand that you wish to connect with our supervisor, to set a proper expectation po, you will be getting the same information from my supervisor."
+  },
+  {
+    "__EMPTY_1": "Thank you for patiently waiting po. Let me hand you over to my supervisor."
+  },
+  {
+    "__EMPTY_1": "I understand where you're coming from."
+  },
+  {
+    "__EMPTY_1": "Hi  XXXXXX ,\n\nThank you for contacting Shopee Philippines.\n\nWe have received your concern and are coordinating this to the assigned team.\nWe really appreciate your patience and understanding as we work through this.\n\nIf you have any further inquiries, please do not hesitate to contact us again via Live Chat.\n\nBest regards,\nShopee Support Team"
+  },
+  {
+    "__EMPTY_1": "We understand that you want to request cancellation for order, [ORDER SN]. Upon checking, we are unable to process the cancellation from our end. You have the option to refuse the order upon delivery."
+  },
+  {
+    "__EMPTY_1": "Please be reminded that canceling 2 or more Cash on Delivery (COD) orders may result in the payment method being unavailable for 90 days. An appeal for this can be filed, if you are not at fault. For further details, kindly refer to this guide: https://help.shopee.ph/portal/article/135000"
+  },
+  {
+    "__EMPTY_1": "\"I understand po, but since the parcel has already been paid for, we can definitely take note of your situation. However, please be informed po that we’re unable to take further action on the parcel or process a refund, as it’s not associated with your account. We truly appreciate your understanding po.\""
+  },
+  {
+    "__EMPTY_1": "I completely understand your concern po and nangyari rin ito sa akin before na nag return ako gamit ibang courier and naibalik naman po, kailangan lang po talaga natin maghintay as we are also following a process here."
+  },
+  {
+    "__EMPTY_1": "I believe na explain ko na po sa inyo ang details for this one and aside from this, may ibang request pa po ba kayo?"
+  },
+  {
+    "__EMPTY_1": "Going back to the issue po, if you want us to have this processed completely po, let us do the process first and wait nalang po kayo sa update."
+  },
+  {
+    "__EMPTY_1": "Di naman ito isinasa-walang bahala namin, we are also making sure this is being monitored po para sa inyo upang maibalik na ito sa inyo sa lalong madaling panahon, give us enough time to complete the process lang po."
+  },
+  {
+    "__EMPTY_1": "I completely understand your concern po and nangyari rin ito sa akin before na nag return ako gamit ibang courier and naibalik naman po, kailangan lang po talaga natin maghintay as we are also following a process here."
+  },
+  {
+    "__EMPTY_3": "For your convenience, you may also request the rider’s contact information from Pixie, Shopee’s virtual assistant, by following these steps:"
+  },
+  {
+    "__EMPTY_3": "Go to Me tab, then under My Purchases, tap To Receive"
+  },
+  {
+    "__EMPTY_3": "Select “Track Order” under the order you want to check"
+  },
+  {
+    "__EMPTY_3": "Tap the Customer Service icon (🎧) to chat with Pixie"
+  },
+  {
+    "__EMPTY_3": "Type in or select “How do I contact the assigned rider/courier of my parcel?”"
+  },
+  {
+    "__EMPTY_3": "Pixie will display the driver’s contact number."
+  },
+  {
+    "__EMPTY_1": "May iba pa po ba kayong concern aside from this po?"
+  },
+  {
+    "__EMPTY_1": "Once the item is successfully returned to the seller, your refund will be credited back along with your voucher that you used on this order po."
+  },
+  {
+    "__EMPTY_1": "I kindly asked for your patience and understanding din po, rest assured once the order will successfully returned to the seller, voucher and refund will be process. "
+  }
+]
